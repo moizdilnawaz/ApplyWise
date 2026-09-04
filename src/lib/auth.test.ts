@@ -1,0 +1,6 @@
+import {describe,expect,it} from "vitest";
+import {buildAuthCallbackUrl,safeInternalRedirect} from "@/lib/auth";
+describe("safeInternalRedirect",()=>{it("allows an internal application path",()=>expect(safeInternalRedirect("/onboarding?step=resume")).toBe("/onboarding?step=resume"));it("rejects protocol-relative redirects",()=>expect(safeInternalRedirect("//evil.example")).toBe("/dashboard"));it("rejects backslash URL confusion",()=>expect(safeInternalRedirect("/\\evil.example")).toBe("/dashboard"));it("uses the fallback when absent",()=>expect(safeInternalRedirect(null,"/login")).toBe("/login"))});
+
+describe("buildAuthCallbackUrl",()=>{it("builds a PKCE callback with a safe internal destination",()=>expect(buildAuthCallbackUrl("https://applywise.example","/jobs/new?from=login")).toBe("https://applywise.example/auth/callback?next=%2Fjobs%2Fnew%3Ffrom%3Dlogin"));it("rejects an external destination",()=>expect(buildAuthCallbackUrl("https://applywise.example","//evil.example")).toBe("https://applywise.example/auth/callback?next=%2Fdashboard"));it("supports a custom fallback destination like onboarding",()=>expect(buildAuthCallbackUrl("https://applywise.example",null,"/onboarding")).toBe("https://applywise.example/auth/callback?next=%2Fonboarding"))});
+

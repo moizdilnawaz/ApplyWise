@@ -1,0 +1,337 @@
+<!DOCTYPE html><html class="h-full" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Cover Letter Editor - ApplyWise</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-fixed": "#6ffbbe",
+                        "outline-variant": "#c7c4d8",
+                        "on-secondary-fixed": "#141b2b",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "on-secondary-fixed-variant": "#404758",
+                        "surface": "#f8f9fa",
+                        "tertiary-container": "#006e4b",
+                        "surface-variant": "#e1e3e4",
+                        "on-primary-fixed": "#0f0069",
+                        "secondary-container": "#d9dff5",
+                        "tertiary": "#005338",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-container": "#edeeef",
+                        "surface-dim": "#d9dadb",
+                        "outline": "#777587",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#c0c6db",
+                        "on-error-container": "#93000a",
+                        "secondary": "#575e70",
+                        "inverse-primary": "#c3c0ff",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "surface-tint": "#4d44e3",
+                        "on-primary-container": "#dad7ff",
+                        "on-tertiary": "#ffffff",
+                        "primary": "#3525cd",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "secondary-fixed": "#dce2f7",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "on-tertiary-fixed": "#002113",
+                        "on-secondary-container": "#5c6274",
+                        "surface-bright": "#f8f9fa",
+                        "surface-container-high": "#e7e8e9",
+                        "on-tertiary-container": "#67f4b7",
+                        "primary-fixed": "#e2dfff",
+                        "background": "#f8f9fa",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#464555",
+                        "on-background": "#191c1d",
+                        "primary-container": "#4f46e5",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2e3132",
+                        "on-surface": "#191c1d",
+                        "surface-container-highest": "#e1e3e4"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "2xl": "48px",
+                        "xs": "4px",
+                        "3xl": "64px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "sm": "8px",
+                        "lg": "24px",
+                        "gutter": "24px",
+                        "sidebar-width": "260px",
+                        "unit": "4px",
+                        "container-max": "1280px",
+                        "sidebar-collapsed": "72px"
+                    },
+                    fontFamily: {
+                        "headline-md": ["Geist"],
+                        "body-sm": ["Inter"],
+                        "label-sm": ["Geist"],
+                        "headline-lg": ["Geist"],
+                        "headline-lg-mobile": ["Geist"],
+                        "display-lg": ["Geist"],
+                        "label-md": ["Geist"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    fontSize: {
+                        "headline-md": ["24px", { lineHeight: "1.3", fontWeight: "500" }],
+                        "body-sm": ["14px", { lineHeight: "1.5", fontWeight: "400" }],
+                        "label-sm": ["12px", { lineHeight: "1", fontWeight: "600" }],
+                        "headline-lg": ["32px", { lineHeight: "1.2", letterSpacing: "-0.02em", fontWeight: "600" }],
+                        "headline-lg-mobile": ["24px", { lineHeight: "1.2", fontWeight: "600" }],
+                        "display-lg": ["48px", { lineHeight: "1.1", letterSpacing: "-0.04em", fontWeight: "600" }],
+                        "label-md": ["14px", { lineHeight: "1", letterSpacing: "0.01em", fontWeight: "500" }],
+                        "body-md": ["16px", { lineHeight: "1.5", fontWeight: "400" }],
+                        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md h-full flex overflow-hidden">
+<!-- SideNavBar -->
+<nav class="hidden md:flex flex-col h-full py-lg fixed left-0 top-0 h-full w-sidebar-width bg-surface-container-low dark:bg-surface-container-lowest border-r border-outline-variant dark:border-outline z-50">
+<div class="px-lg mb-xl">
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">ApplyWise</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">AI Career Suite</p>
+</div>
+<div class="flex-1 overflow-y-auto space-y-sm px-md">
+<!-- Navigation Items -->
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-label-md text-label-md">My Resumes</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg bg-primary-fixed-dim/5 text-primary border-l-2 border-primary font-medium hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-md text-label-md">Studio</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">travel_explore</span>
+<span class="font-label-md text-label-md">Matcher</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-label-md text-label-md">Applications</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-label-md text-label-md">Coach</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">video_chat</span>
+<span class="font-label-md text-label-md">Interview Prep</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-label-md text-label-md">Templates</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="font-label-md text-label-md">Support</span>
+</a>
+</div>
+<div class="mt-auto px-md pt-lg border-t border-outline-variant">
+<button class="w-full mb-md bg-primary-container text-on-primary py-sm rounded-lg font-label-md text-label-md flex items-center justify-center gap-sm shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined" style="font-size: 18px;">workspace_premium</span>
+                Upgrade to Pro
+            </button>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-label-md text-label-md">User Profile</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col md:ml-[260px] h-full overflow-hidden bg-background">
+<!-- TopNavBar (Mobile only in this context, but keeping structure per prompt if needed, hiding on desktop as side nav is primary) -->
+<header class="md:hidden flex justify-between items-center h-16 px-lg w-full bg-surface/80 backdrop-blur-md dark:bg-surface-dim/80 border-b border-outline-variant dark:border-outline shadow-sm docked full-width top-0 sticky z-40">
+<span class="font-headline-md text-headline-md font-semibold text-on-surface dark:text-on-background">ApplyWise</span>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined text-primary dark:text-inverse-primary hover:bg-surface-container-highest/50 rounded-full transition-all p-sm">notifications</button>
+</div>
+</header>
+<!-- Editor Toolbar -->
+<div class="h-16 border-b border-outline-variant bg-surface flex items-center justify-between px-lg shrink-0">
+<div class="flex items-center gap-md">
+<button class="text-on-surface-variant hover:text-on-surface flex items-center gap-xs">
+<span class="material-symbols-outlined">arrow_back</span>
+<span class="font-label-md text-label-md">Back</span>
+</button>
+<div class="h-4 w-px bg-outline-variant mx-sm"></div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Cover Letter for Senior Frontend Developer</h2>
+<span class="px-sm py-xs bg-surface-container-high text-on-surface-variant rounded-full font-label-sm text-label-sm flex items-center gap-xs ml-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+                    Auto-saved
+                </span>
+</div>
+<div class="flex items-center gap-sm">
+<button class="px-md py-sm rounded-lg bg-surface-container text-on-surface font-label-md text-label-md border border-outline-variant hover:bg-surface-container-high transition-colors flex items-center gap-sm">
+<span class="material-symbols-outlined" style="font-size: 18px;">picture_as_pdf</span>
+                    Download PDF
+                </button>
+<button class="px-md py-sm rounded-lg bg-surface-container text-on-surface font-label-md text-label-md border border-outline-variant hover:bg-surface-container-high transition-colors flex items-center gap-sm">
+<span class="material-symbols-outlined" style="font-size: 18px;">description</span>
+                    Download DOCX
+                </button>
+<button class="px-md py-sm rounded-lg bg-primary-container text-on-primary font-label-md text-label-md shadow-sm hover:shadow-md transition-shadow flex items-center gap-sm ml-sm">
+<span class="material-symbols-outlined" style="font-size: 18px;">content_copy</span>
+                    Copy Text
+                </button>
+</div>
+</div>
+<!-- Split Workspace -->
+<div class="flex-1 flex overflow-hidden">
+<!-- Left: Configuration Panel -->
+<aside class="w-80 border-r border-outline-variant bg-surface overflow-y-auto flex-shrink-0 flex flex-col">
+<div class="p-lg space-y-xl flex-1">
+<div class="space-y-sm">
+<h3 class="font-label-md text-label-md text-on-surface flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary" style="font-size: 18px;">tune</span>
+                            AI Configuration
+                        </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Adjust parameters to tailor your cover letter.</p>
+</div>
+<!-- Tone Selection -->
+<div class="space-y-md">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Tone</label>
+<div class="grid grid-cols-2 gap-sm">
+<button class="px-sm py-sm rounded-lg border-2 border-primary bg-primary-fixed/10 text-primary font-label-md text-label-md text-center">
+                                Professional
+                            </button>
+<button class="px-sm py-sm rounded-lg border border-outline-variant bg-surface text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label-md text-label-md text-center transition-colors">
+                                Confident
+                            </button>
+<button class="px-sm py-sm rounded-lg border border-outline-variant bg-surface text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label-md text-label-md text-center transition-colors">
+                                Concise
+                            </button>
+<button class="px-sm py-sm rounded-lg border border-outline-variant bg-surface text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label-md text-label-md text-center transition-colors">
+                                Enthusiastic
+                            </button>
+</div>
+</div>
+<!-- Length Selection -->
+<div class="space-y-md">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Length</label>
+<div class="flex rounded-lg border border-outline-variant overflow-hidden">
+<button class="flex-1 py-sm bg-surface text-on-surface-variant hover:bg-surface-container font-label-md text-label-md border-r border-outline-variant transition-colors">
+                                Short
+                            </button>
+<button class="flex-1 py-sm bg-primary-container text-on-primary font-label-md text-label-md border-r border-outline-variant transition-colors">
+                                Standard
+                            </button>
+<button class="flex-1 py-sm bg-surface text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-colors">
+                                Detailed
+                            </button>
+</div>
+</div>
+<!-- Focus Selection -->
+<div class="space-y-md">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Primary Focus</label>
+<div class="space-y-sm">
+<label class="flex items-center gap-md p-md rounded-lg border border-outline-variant bg-surface hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="text-primary focus:ring-primary h-4 w-4 border-outline" name="focus" type="radio">
+<span class="font-label-md text-label-md text-on-surface">Technical Skills</span>
+</label>
+<label class="flex items-center gap-md p-md rounded-lg border border-outline-variant bg-surface hover:bg-surface-container cursor-pointer transition-colors">
+<input class="text-primary focus:ring-primary h-4 w-4 border-outline" name="focus" type="radio">
+<span class="font-label-md text-label-md text-on-surface">Leadership &amp; Impact</span>
+</label>
+<label class="flex items-center gap-md p-md rounded-lg border border-outline-variant bg-surface hover:bg-surface-container cursor-pointer transition-colors">
+<input class="text-primary focus:ring-primary h-4 w-4 border-outline" name="focus" type="radio">
+<span class="font-label-md text-label-md text-on-surface">Career Transition</span>
+</label>
+</div>
+</div>
+<!-- Job Description Context (Optional) -->
+<div class="space-y-md">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Target Job Description</label>
+<textarea class="w-full h-24 rounded-lg border border-outline-variant bg-surface-container-low p-md font-body-sm text-body-sm text-on-surface focus:border-primary focus:ring-1 focus:ring-primary resize-none placeholder:text-outline" placeholder="Paste key responsibilities or requirements here..."></textarea>
+</div>
+</div>
+<div class="p-lg border-t border-outline-variant bg-surface-container-low">
+<button class="w-full bg-surface-container text-on-surface border border-outline-variant py-md rounded-lg font-label-md text-label-md flex items-center justify-center gap-sm shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-primary" style="font-size: 18px;">autorenew</span>
+                        Regenerate Letter
+                    </button>
+</div>
+</aside>
+<!-- Right: Live Editor Document -->
+<section class="flex-1 overflow-y-auto bg-surface-container-low p-2xl flex justify-center items-start">
+<!-- A4 Style Document -->
+<div class="w-[800px] bg-surface rounded-sm shadow-lg border border-outline-variant p-[64px] min-h-[1130px] font-body-md text-body-md text-on-surface space-y-lg relative group">
+<!-- AI Accent indicator -->
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-transparent opacity-50 rounded-t-sm"></div>
+<!-- Edit Overlay Hint -->
+<div class="absolute inset-0 bg-surface/50 backdrop-blur-sm opacity-0 group-hover:opacity-0 transition-opacity pointer-events-none flex items-center justify-center">
+<!-- Kept hidden, just for structure if interactive later -->
+</div>
+<!-- Document Content -->
+<div class="space-y-sm pb-xl border-b border-outline-variant">
+<h1 class="font-display-lg text-display-lg text-on-background">Alex Morgan</h1>
+<p class="text-on-surface-variant">San Francisco, CA • (555) 123-4567 • alex.morgan@email.com • linkedin.com/in/alexmorgan</p>
+</div>
+<div class="space-y-xs pt-md">
+<p>October 24, 2023</p>
+<br>
+<p>Hiring Manager<br>TechNova Innovations<br>1200 Innovation Way<br>San Francisco, CA 94105</p>
+</div>
+<div class="space-y-md pt-md">
+<p>Dear Hiring Manager,</p>
+<div class="p-sm -mx-sm rounded hover:bg-surface-container-high transition-colors cursor-text border border-transparent hover:border-outline-variant">
+<p>I am writing to express my strong interest in the Senior Frontend Developer position at TechNova Innovations. With over six years of experience architecting scalable web applications and a proven track record of leading high-performing UI teams, I am confident in my ability to drive technical excellence and deliver exceptional user experiences at TechNova.</p>
+</div>
+<div class="p-sm -mx-sm rounded hover:bg-surface-container-high transition-colors cursor-text border border-transparent hover:border-outline-variant">
+<p>In my current role at StellarTech, I spearheaded the migration of our monolithic legacy application to a modern React/Next.js micro-frontend architecture. This initiative not only reduced page load times by 40% but also improved developer velocity across three product teams. My deep expertise in modern JavaScript frameworks, state management, and performance optimization aligns perfectly with the technical challenges described in your job posting.</p>
+</div>
+<div class="p-sm -mx-sm rounded hover:bg-surface-container-high transition-colors cursor-text border border-transparent hover:border-outline-variant bg-primary-fixed-dim/5 border-primary/20">
+<span class="absolute -left-4 top-2 text-primary opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" style="font-size: 16px;">edit</span>
+</span>
+<p>Beyond technical implementation, I am passionate about establishing robust CI/CD pipelines and mentoring junior developers. At StellarTech, I instituted a comprehensive UI component library that is now utilized across five different enterprise products, ensuring design consistency and significantly reducing time-to-market for new features.</p>
+</div>
+<div class="p-sm -mx-sm rounded hover:bg-surface-container-high transition-colors cursor-text border border-transparent hover:border-outline-variant">
+<p>I am particularly drawn to TechNova's commitment to accessibility and building inclusive digital products. I would welcome the opportunity to discuss how my technical background and leadership experience can contribute to the continued success of your engineering team.</p>
+</div>
+<div class="pt-lg space-y-md">
+<p>Thank you for considering my application. I look forward to the possibility of discussing this exciting opportunity with you.</p>
+<p>Sincerely,</p>
+<br>
+<p class="font-semibold">Alex Morgan</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</body></html>

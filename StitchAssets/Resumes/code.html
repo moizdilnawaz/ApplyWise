@@ -1,0 +1,437 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>My Resumes - ApplyWise</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "inverse-primary": "#c3c0ff",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "outline-variant": "#c7c4d8",
+                        "on-primary-fixed": "#0f0069",
+                        "on-tertiary-container": "#67f4b7",
+                        "inverse-surface": "#2e3132",
+                        "primary-container": "#4f46e5",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#191c1d",
+                        "surface-variant": "#e1e3e4",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "primary-fixed": "#e2dfff",
+                        "on-background": "#191c1d",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#777587",
+                        "on-secondary-fixed": "#141b2b",
+                        "on-secondary-fixed-variant": "#404758",
+                        "surface-bright": "#f8f9fa",
+                        "secondary-container": "#d9dff5",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface": "#f8f9fa",
+                        "surface-dim": "#d9dadb",
+                        "tertiary": "#005338",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-container-highest": "#e1e3e4",
+                        "secondary-fixed-dim": "#c0c6db",
+                        "secondary-fixed": "#dce2f7",
+                        "background": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-container": "#dad7ff",
+                        "primary": "#3525cd",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "on-tertiary-fixed": "#002113",
+                        "on-surface-variant": "#464555",
+                        "tertiary-fixed": "#6ffbbe",
+                        "on-secondary-container": "#5c6274",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#006e4b",
+                        "surface-container": "#edeeef",
+                        "surface-tint": "#4d44e3",
+                        "secondary": "#575e70"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "3xl": "64px",
+                        "sidebar-width": "260px",
+                        "xl": "32px",
+                        "2xl": "48px",
+                        "gutter": "24px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "sidebar-collapsed": "80px",
+                        "container-max": "1280px",
+                        "unit": "4px",
+                        "xs": "4px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Geist"],
+                        "label-md": ["Geist"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Geist"],
+                        "headline-lg": ["Geist"],
+                        "headline-md": ["Geist"],
+                        "body-lg": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "headline-lg-mobile": ["Geist"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "1", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "1", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        #sidebar, #main-content {
+            transition: width 0.3s ease, margin-left 0.3s ease;
+        }
+    </style>
+<script>
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const mainContent = document.getElementById('main-content');
+            const texts = document.querySelectorAll('.sidebar-text');
+            const toggleIcon = document.getElementById('toggle-icon');
+            
+            sidebar.classList.toggle('w-sidebar-width');
+            sidebar.classList.toggle('w-sidebar-collapsed');
+            
+            mainContent.classList.toggle('md:ml-sidebar-width');
+            mainContent.classList.toggle('md:ml-sidebar-collapsed');
+            
+            texts.forEach(el => el.classList.toggle('hidden'));
+            
+            if (sidebar.classList.contains('w-sidebar-collapsed')) {
+                toggleIcon.textContent = 'keyboard_double_arrow_right';
+            } else {
+                toggleIcon.textContent = 'keyboard_double_arrow_left';
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex text-body-md">
+<!-- SideNavBar -->
+<nav class="bg-surface-container-low dark:bg-surface-container-lowest text-primary dark:text-inverse-primary font-body-md text-body-md fixed left-0 top-0 h-full w-sidebar-width border-r border-outline-variant dark:border-outline hidden md:flex flex-col py-lg z-50 overflow-hidden" id="sidebar">
+<div class="px-md mb-xl flex items-center gap-md">
+<div class="w-10 h-10 rounded bg-primary-container text-on-primary-container flex-shrink-0 flex items-center justify-center font-bold font-headline-md text-headline-md">A</div>
+<div class="sidebar-text whitespace-nowrap">
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">ApplyWise</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">AI Career Suite</p>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto overflow-x-hidden px-sm flex flex-col gap-xs">
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0">dashboard</span>
+<span class="sidebar-text whitespace-nowrap">Dashboard</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0">person</span>
+<span class="sidebar-text whitespace-nowrap">Profile</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg bg-primary-fixed-dim/5 text-primary border-l-2 border-primary font-medium active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0">description</span>
+<span class="sidebar-text whitespace-nowrap">My Resumes</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0">auto_awesome</span>
+<span class="sidebar-text whitespace-nowrap">Studio</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0">travel_explore</span>
+<span class="sidebar-text whitespace-nowrap">Matcher</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0">assignment</span>
+<span class="sidebar-text whitespace-nowrap">Applications</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0">psychology</span>
+<span class="sidebar-text whitespace-nowrap">Coach</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0">video_chat</span>
+<span class="sidebar-text whitespace-nowrap">Interview Prep</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0">grid_view</span>
+<span class="sidebar-text whitespace-nowrap">Templates</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0">settings</span>
+<span class="sidebar-text whitespace-nowrap">Settings</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0">help</span>
+<span class="sidebar-text whitespace-nowrap">Support</span>
+</a>
+</div>
+<div class="px-md mt-auto pt-lg pb-sm">
+<div class="sidebar-text">
+<button class="w-full bg-primary-container text-on-primary-container font-label-md text-label-md py-sm rounded-lg shadow-sm hover:opacity-90 transition-opacity mb-md whitespace-nowrap">Upgrade to Pro</button>
+</div>
+<a class="flex items-center gap-md px-sm py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 mb-sm" href="#">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0">account_circle</span>
+<span class="sidebar-text whitespace-nowrap">User Profile</span>
+</a>
+<button class="flex items-center gap-md px-sm py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200 w-full" onclick="toggleSidebar()">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0" id="toggle-icon">keyboard_double_arrow_left</span>
+<span class="sidebar-text whitespace-nowrap">Collapse</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col min-w-0 md:ml-sidebar-width w-full" id="main-content">
+<!-- TopNavBar -->
+<header class="bg-surface/80 backdrop-blur-md dark:bg-surface-dim/80 text-primary dark:text-inverse-primary font-label-md text-label-md docked full-width top-0 sticky z-40 border-b border-outline-variant dark:border-outline shadow-sm flex justify-between items-center h-16 px-lg w-full">
+<div class="flex items-center gap-md md:hidden">
+<div class="font-headline-md text-headline-md font-semibold text-on-surface dark:text-on-background">ApplyWise</div>
+</div>
+<div class="flex-1 flex items-center justify-start max-w-md hidden md:flex focus-within:ring-2 focus-within:ring-primary/20 rounded-full bg-surface-container-low px-sm py-xs">
+<span class="material-symbols-outlined text-on-surface-variant ml-sm mr-xs">search</span>
+<input class="bg-transparent border-none outline-none text-body-sm w-full text-on-surface placeholder:text-outline focus:ring-0" placeholder="Search resumes, applications..." type="text">
+</div>
+<div class="flex items-center gap-md">
+<button class="hidden md:flex items-center gap-sm bg-surface-container text-on-surface-variant font-label-md text-label-md py-[6px] px-md rounded-full border border-outline-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">magic_button</span>
+                    AI Shortcut
+                </button>
+<button class="bg-primary-container text-on-primary font-label-md text-label-md py-[6px] px-md rounded-full shadow-sm hover:opacity-90 transition-opacity flex items-center gap-sm">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                    New Application
+                </button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-highest/50 transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-secondary-container overflow-hidden ml-sm cursor-pointer border border-outline-variant">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="A clean, professional headshot photo of a young professional in an office setting. The lighting is bright and even, casting soft shadows, conveying a modern, approachable, and competent demeanor. The background is a slightly blurred modern office space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhVL5P2o5rSFOeZidgRztxp9QEN36DOde-LpWrkXmS9TyamzKmHvh_nOPZgCOeWaol2B6T0n1MyibfeJIW-iMTLJGdtlREp1PsoiSjYCfTBXodwl-Bi6fZeEScQKFU75Cb0YdJIeq6AYxmWNwRew7G5F52TH50Z5WFcawcXOaUQ5LL6k7jbj7D8dgvTjo2_T_M-49x8rAfb7TJbbZchuXiH65uNhZy4KMhNhjW3gYIauP7Ewig8V6b">
+</div>
+</div>
+</header>
+<!-- Page Content -->
+<div class="p-lg md:p-2xl max-w-container-max mx-auto w-full">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-md mb-2xl">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-xs">My Resumes</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Create a master resume and tailored versions for different opportunities.</p>
+</div>
+<div class="flex gap-md">
+<button class="bg-surface text-on-surface font-label-md text-label-md py-sm px-md rounded-lg border border-outline-variant shadow-sm hover:bg-surface-container-low transition-colors flex items-center gap-sm">
+<span class="material-symbols-outlined text-[18px]">upload</span>
+                        Import Resume
+                    </button>
+<button class="bg-primary-container text-on-primary font-label-md text-label-md py-sm px-md rounded-lg shadow-sm hover:opacity-90 transition-opacity flex items-center gap-sm">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                        Create Resume
+                    </button>
+</div>
+</div>
+<!-- Resumes Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-lg mb-3xl">
+<!-- Master Resume Card -->
+<div class="bg-surface rounded-xl border border-outline-variant p-md flex flex-col md:flex-row gap-lg hover:shadow-sm transition-shadow duration-200 group">
+<div class="w-full md:w-40 aspect-[1/1.4] bg-surface-container-low rounded-lg border border-outline-variant/50 overflow-hidden relative flex-shrink-0">
+<img alt="Resume Thumbnail" class="w-full h-full object-cover opacity-80" data-alt="A clean, modern minimalist resume template design with a prominent header, a distinct sidebar for skills, and a main body area with subtle horizontal dividers. The typography is crisp and professional, utilizing generous whitespace. It exudes a polished, tech-industry aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSvLaAPZXezJVFf9xN-S0_cK8kvlTlXMTJLZR-5HHEAVxu6dDqYYhl_WOE3UQPClVfAspfWg7N0uZJ9jrKvvPWcSvpSICBS9FLsms5PIIRggk--ubUB09W8K9sTwcJbzwn3OUHjVEfY3Cm6999cGmwUjNwKIInc3EMx6hX1yqAShanOXOCcUwgZQoPGBF4nN8H-h13cq2hymn_LB1Fl5h4PquyvVrhWU6bN3CFB3HndLkGSoFRFSYx">
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-sm">
+<button class="bg-surface text-primary font-label-sm text-label-sm py-xs px-sm rounded-full shadow-sm">Preview</button>
+</div>
+</div>
+<div class="flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface line-clamp-2 leading-tight">Master Software Engineer Resume</h3>
+<button class="text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low rounded-full w-8 h-8 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">Target Role: Software Engineering</p>
+<div class="flex items-center gap-sm mb-md bg-tertiary-container/10 self-start px-sm py-xs rounded-full border border-tertiary-container/20">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">health_and_safety</span>
+<span class="font-label-sm text-label-sm text-tertiary-container">92 / 100 Excellent</span>
+</div>
+<div class="mt-auto">
+<p class="font-body-sm text-body-sm text-outline mb-md">Updated 2 hours ago • 12 tailored versions</p>
+<div class="flex flex-wrap gap-sm">
+<button class="flex items-center gap-xs bg-surface-container-low text-on-surface font-label-md text-label-md py-xs px-sm rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+                                    Edit
+                                </button>
+<button class="flex items-center gap-xs bg-primary-fixed-dim/10 text-primary font-label-md text-label-md py-xs px-sm rounded-lg hover:bg-primary-fixed-dim/20 transition-colors border border-primary/20">
+<span class="material-symbols-outlined text-[16px]">auto_awesome</span>
+                                    Tailor for Job
+                                </button>
+<button class="flex items-center gap-xs bg-surface-container-low text-on-surface font-label-md text-label-md py-xs px-sm rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[16px]">download</span>
+                                    Download
+                                </button>
+<button class="flex items-center gap-xs bg-surface-container-low text-on-surface font-label-md text-label-md py-xs px-sm rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Tailored Resume Card -->
+<div class="bg-surface rounded-xl border border-outline-variant p-md flex flex-col md:flex-row gap-lg hover:shadow-sm transition-shadow duration-200 group">
+<div class="w-full md:w-40 aspect-[1/1.4] bg-surface-container-low rounded-lg border border-outline-variant/50 overflow-hidden relative flex-shrink-0">
+<img alt="Resume Thumbnail" class="w-full h-full object-cover opacity-80" data-alt="A clean, modern minimalist resume template design tailored for a frontend developer. It features a bold name header, a two-column layout highlighting technical skills like React and Tailwind, and a structured experience section. The typography is sleek, using a sans-serif font against a crisp white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB87l-edyrBXCCRb-dgRu8UiqMk-b64xFgQFiDgg0tuPso6RnoOpsc6ltl8EmpNGI8nhoS2T-UvF4P1gCZU1XvxcHpd4e07_-jhj8uysMf4QJNsq64dFl01I8LjC3CwrmeL-X5PSpxehol82Tfu664VWSqJySypTBNxWrJpPyWWZsd4ZOPd9fUfqWG5obrQ9gYGG9JZvIFORjWKPZYpW6kM-TkX9Y_aOP7iGFcl5BQBnV4FxDxXb0r-">
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-sm">
+<button class="bg-surface text-primary font-label-sm text-label-sm py-xs px-sm rounded-full shadow-sm">Preview</button>
+</div>
+</div>
+<div class="flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface line-clamp-2 leading-tight">Frontend Developer - Startup Tech</h3>
+<button class="text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low rounded-full w-8 h-8 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">Target Role: Frontend UI/UX</p>
+<div class="flex items-center gap-sm mb-md bg-[#ffdad6]/20 self-start px-sm py-xs rounded-full border border-[#ba1a1a]/20">
+<span class="material-symbols-outlined text-[16px] text-[#ba1a1a]">warning</span>
+<span class="font-label-sm text-label-sm text-[#ba1a1a]">68 / 100 Needs Imp.</span>
+</div>
+<div class="mt-auto">
+<p class="font-body-sm text-body-sm text-outline mb-md">Updated 1 day ago • 1 tailored version</p>
+<div class="flex flex-wrap gap-sm">
+<button class="flex items-center gap-xs bg-surface-container-low text-on-surface font-label-md text-label-md py-xs px-sm rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+                                    Edit
+                                </button>
+<button class="flex items-center gap-xs bg-primary-fixed-dim/10 text-primary font-label-md text-label-md py-xs px-sm rounded-lg hover:bg-primary-fixed-dim/20 transition-colors border border-primary/20">
+<span class="material-symbols-outlined text-[16px]">auto_awesome</span>
+                                    Tailor for Job
+                                </button>
+<button class="flex items-center gap-xs bg-surface-container-low text-on-surface font-label-md text-label-md py-xs px-sm rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[16px]">download</span>
+                                    Download
+                                </button>
+<button class="flex items-center gap-xs bg-surface-container-low text-on-surface font-label-md text-label-md py-xs px-sm rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Resume Version History -->
+<div class="bg-surface rounded-xl border border-outline-variant overflow-hidden shadow-sm">
+<div class="p-md border-b border-outline-variant bg-surface-container-lowest flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-on-surface">Recent Tailored Versions</h3>
+<button class="text-primary font-label-md text-label-md hover:underline">View All</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low/50">
+<th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant font-medium border-b border-outline-variant/50">Company &amp; Role</th>
+<th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant font-medium border-b border-outline-variant/50">Match Score</th>
+<th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant font-medium border-b border-outline-variant/50">Date</th>
+<th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant font-medium border-b border-outline-variant/50">Status</th>
+<th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant font-medium border-b border-outline-variant/50 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-body-sm">
+<tr class="hover:bg-surface-container-lowest transition-colors border-b border-outline-variant/30 last:border-0 group">
+<td class="py-md px-md">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded bg-surface-container flex items-center justify-center font-label-md text-label-md text-on-surface">M</div>
+<div>
+<p class="font-medium text-on-surface">Microsoft</p>
+<p class="text-on-surface-variant text-xs">Software Engineer</p>
+</div>
+</div>
+</td>
+<td class="py-md px-md">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-tertiary-container/10 text-tertiary-container border border-tertiary-container/20">91% Match</span>
+</td>
+<td class="py-md px-md text-on-surface-variant">Aug 18</td>
+<td class="py-md px-md">
+<span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-primary-fixed-dim/20 text-primary border border-primary/20">Interview</span>
+</td>
+<td class="py-md px-md text-right">
+<button class="text-on-surface-variant hover:text-primary transition-colors opacity-0 group-hover:opacity-100 p-1">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest transition-colors border-b border-outline-variant/30 last:border-0 group">
+<td class="py-md px-md">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded bg-surface-container flex items-center justify-center font-label-md text-label-md text-on-surface">A</div>
+<div>
+<p class="font-medium text-on-surface">Amazon</p>
+<p class="text-on-surface-variant text-xs">Backend Engineer</p>
+</div>
+</div>
+</td>
+<td class="py-md px-md">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-secondary-container/30 text-on-secondary-container border border-secondary-container/50">84% Match</span>
+</td>
+<td class="py-md px-md text-on-surface-variant">Aug 15</td>
+<td class="py-md px-md">
+<span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-surface-container-high text-on-surface-variant border border-outline-variant">Screening</span>
+</td>
+<td class="py-md px-md text-right">
+<button class="text-on-surface-variant hover:text-primary transition-colors opacity-0 group-hover:opacity-100 p-1">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest transition-colors border-b border-outline-variant/30 last:border-0 group">
+<td class="py-md px-md">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded bg-surface-container flex items-center justify-center font-label-md text-label-md text-on-surface">U</div>
+<div>
+<p class="font-medium text-on-surface">Ubisoft</p>
+<p class="text-on-surface-variant text-xs">Unity Developer</p>
+</div>
+</div>
+</td>
+<td class="py-md px-md">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-tertiary-container/10 text-tertiary-container border border-tertiary-container/20">93% Match</span>
+</td>
+<td class="py-md px-md text-on-surface-variant">Aug 17</td>
+<td class="py-md px-md">
+<span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-surface-container-high text-on-surface-variant border border-outline-variant">Applied</span>
+</td>
+<td class="py-md px-md text-right">
+<button class="text-on-surface-variant hover:text-primary transition-colors opacity-0 group-hover:opacity-100 p-1">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</body></html>

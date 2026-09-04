@@ -1,0 +1,379 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ApplyWise AI - Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#001e2f",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#dce2f7",
+                        "tertiary-fixed-dim": "#89ceff",
+                        "tertiary-fixed": "#c9e6ff",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#c7c4d8",
+                        "ai-glow": "rgba(79, 70, 229, 0.05)",
+                        "on-primary": "#ffffff",
+                        "error": "#ef4444",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "outline": "#777587",
+                        "primary-container": "#4f46e5",
+                        "secondary": "#575e70",
+                        "on-background": "#191c1d",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#b8e0ff",
+                        "tertiary": "#004d70",
+                        "tertiary-container": "#006693",
+                        "on-primary-container": "#dad7ff",
+                        "on-secondary-fixed-variant": "#404758",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary-fixed": "#0f0069",
+                        "inverse-on-surface": "#f0f1f2",
+                        "success": "#10b981",
+                        "surface-container-high": "#e7e8e9",
+                        "secondary-container": "#d9dff5",
+                        "on-secondary-container": "#5c6274",
+                        "surface-container": "#edeeef",
+                        "inverse-primary": "#c3c0ff",
+                        "on-surface-variant": "#464555",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#e2dfff",
+                        "primary": "#3525cd",
+                        "on-secondary-fixed": "#141b2b",
+                        "warning": "#f59e0b",
+                        "tier-pro": "#4f46e5",
+                        "surface-tint": "#4d44e3",
+                        "secondary-fixed-dim": "#c0c6db",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-surface": "#191c1d",
+                        "on-tertiary-fixed-variant": "#004c6e",
+                        "tier-pro-plus": "#8b5cf6",
+                        "inverse-surface": "#2e3132",
+                        "background": "#f8f9fa",
+                        "surface-variant": "#e1e3e4",
+                        "surface": "#f8f9fa"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "2xl": "48px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "sidebar-collapsed": "72px",
+                        "base": "4px",
+                        "xl": "32px",
+                        "sidebar-desktop": "260px",
+                        "max-content": "1280px",
+                        "lg": "24px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Geist"],
+                        "headline-lg-mobile": ["Geist"],
+                        "body-sm": ["Inter"],
+                        "display-lg": ["Geist"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Geist"],
+                        "label-md": ["Geist"],
+                        "headline-md": ["Geist"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "1", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #4f46e5;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #4f46e5;
+        }
+        .toggle-checkbox {
+            right: 0;
+            z-index: 1;
+            border-color: #e5e7eb;
+            transition: all 0.3s;
+        }
+        .toggle-label {
+            width: 3rem;
+            height: 1.5rem;
+            background-color: #e5e7eb;
+            border-radius: 9999px;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .toggle-label:after {
+            content: '';
+            position: absolute;
+            top: 0.125rem;
+            left: 0.125rem;
+            width: 1.25rem;
+            height: 1.25rem;
+            background-color: white;
+            border-radius: 50%;
+            transition: all 0.3s;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .toggle-checkbox:checked + .toggle-label:after {
+            transform: translateX(1.5rem);
+        }
+        
+        .ai-glow-active {
+            box-shadow: inset 0 0 0 1px rgba(79, 70, 229, 0.1), 0 4px 12px rgba(79, 70, 229, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex">
+<!-- SideNavBar Component -->
+<aside class="hidden md:flex flex-col h-screen p-md bg-surface border-r border-outline-variant w-sidebar-desktop fixed left-0 top-0 z-50">
+<div class="mb-xl flex items-center space-x-3 px-sm">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<div>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">ApplyWise AI</h1>
+<p class="font-label-sm text-label-sm text-outline">Career OS v2.4</p>
+</div>
+</div>
+<nav class="flex-1 space-y-sm overflow-y-auto">
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:transition-all duration-200 scale-98 transition-transform font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:transition-all duration-200 scale-98 transition-transform font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">person</span>
+<span>Profile</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:transition-all duration-200 scale-98 transition-transform font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">description</span>
+<span>My Resumes</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:transition-all duration-200 scale-98 transition-transform font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span>Studio</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:transition-all duration-200 scale-98 transition-transform font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">compare_arrows</span>
+<span>Matcher</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:transition-all duration-200 scale-98 transition-transform font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">assignment</span>
+<span>Applications</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:transition-all duration-200 scale-98 transition-transform font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<span>Coach</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:transition-all duration-200 scale-98 transition-transform font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">video_chat</span>
+<span>Interview Prep</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:transition-all duration-200 scale-98 transition-transform font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">dashboard_customize</span>
+<span>Templates</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg bg-secondary-container text-on-secondary-container hover:transition-all duration-200 scale-98 transition-transform font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<div class="mt-auto pt-lg border-t border-outline-variant">
+<button class="w-full py-2 px-4 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-container transition-colors duration-200 shadow-sm">
+                Upgrade to Pro+
+            </button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 md:ml-sidebar-desktop min-h-screen">
+<!-- TopAppBar Component -->
+<header class="flex justify-between items-center h-16 px-lg sticky top-0 z-40 bg-surface/80 backdrop-blur-md border-b border-outline-variant">
+<div class="flex items-center space-x-4 flex-1">
+<div class="relative w-64 focus-within:ring-2 focus-within:ring-primary rounded-lg transition-all duration-200">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-lg font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary" placeholder="Search settings..." type="text">
+</div>
+</div>
+<div class="flex items-center space-x-4">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors duration-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors duration-200">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a young professional in a modern, well-lit studio environment. The lighting is crisp and bright, conveying a clean, modern corporate aesthetic. Deep indigo background tones subtlely reference the brand's elite AI orchestration identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzgt4TiYIZAMdDSYxK_HzX8s9ziMoEK8g-UDRk52U-0AOHmvq5nd5jJiuumddOXNLYpmajqTnqe1mDvNw4iHIAT_1MynYfw1cUEjTBUjkIUg_9kOo8c63veXD9MRqa5-SxJAy_i99nG_rjT2htG0IG5oH-LraHM8qUjk75foIscGTmFyn4GNdz9CuMd_ghlfn-eSg0xzX6zwjVnGIp_A2wjHmTf1TSdX4G9kIDxUtmDO3gIgzRnjLZ">
+</div>
+</div>
+</header>
+<!-- Settings Layout -->
+<div class="p-lg max-w-max-content mx-auto">
+<div class="mb-xl">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-2">Settings</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Manage your account preferences and AI configuration.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-xl">
+<!-- Inner Sidebar (Settings Specific Nav) -->
+<nav class="w-full md:w-64 space-y-1 shrink-0">
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span>Profile</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">manage_accounts</span>
+<span>Account</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors font-semibold border-l-2 border-primary" href="#">
+<span class="material-symbols-outlined text-[20px] text-primary">psychology</span>
+<span>AI Preferences</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">description</span>
+<span>Resume Defaults</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span>Notifications</span>
+</a>
+<a class="flex items-center space-x-3 px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">credit_card</span>
+<span>Billing</span>
+</a>
+</nav>
+<!-- Configuration Canvas -->
+<div class="flex-1 space-y-lg">
+<!-- AI Settings Section -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg ai-glow-active">
+<div class="flex items-center space-x-3 mb-6">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">psychology</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">AI Preferences</h3>
+</div>
+<!-- Writing Style -->
+<div class="mb-8">
+<label class="block font-label-md text-label-md text-on-surface mb-sm">Preferred Writing Style</label>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">Select how the AI should tone your generated content by default.</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<label class="relative flex cursor-pointer rounded-lg border border-primary bg-primary/5 p-4 shadow-sm focus:outline-none">
+<input checked="" class="sr-only" name="writing_style" type="radio" value="professional">
+<span class="flex flex-1">
+<span class="flex flex-col">
+<span class="block font-label-md text-label-md text-primary font-bold">Professional</span>
+<span class="mt-1 flex items-center font-body-sm text-body-sm text-on-surface-variant">Standard corporate tone.</span>
+</span>
+</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</label>
+<label class="relative flex cursor-pointer rounded-lg border border-outline-variant bg-surface p-4 shadow-sm hover:bg-surface-container-low focus:outline-none transition-colors">
+<input class="sr-only" name="writing_style" type="radio" value="concise">
+<span class="flex flex-1">
+<span class="flex flex-col">
+<span class="block font-label-md text-label-md text-on-surface">Concise</span>
+<span class="mt-1 flex items-center font-body-sm text-body-sm text-on-surface-variant">Direct and to the point.</span>
+</span>
+</span>
+</label>
+<label class="relative flex cursor-pointer rounded-lg border border-outline-variant bg-surface p-4 shadow-sm hover:bg-surface-container-low focus:outline-none transition-colors">
+<input class="sr-only" name="writing_style" type="radio" value="achievement">
+<span class="flex flex-1">
+<span class="flex flex-col">
+<span class="block font-label-md text-label-md text-on-surface">Achievement Focused</span>
+<span class="mt-1 flex items-center font-body-sm text-body-sm text-on-surface-variant">Metrics and impact driven.</span>
+</span>
+</span>
+</label>
+</div>
+</div>
+<div class="w-full h-px bg-outline-variant mb-8"></div>
+<!-- Toggles -->
+<div class="space-y-6">
+<div class="flex items-center justify-between p-md rounded-lg hover:bg-surface-container-low transition-colors">
+<div class="pr-md">
+<h4 class="font-label-md text-label-md text-on-surface mb-1">AI Approval Gate</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Always ask before finalizing changes to your master resume.</p>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer" id="toggle_approval" name="toggle_approval" type="checkbox">
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-gray-300 cursor-pointer" for="toggle_approval"></label>
+</div>
+</div>
+<div class="flex items-center justify-between p-md rounded-lg hover:bg-surface-container-low transition-colors">
+<div class="pr-md">
+<div class="flex items-center space-x-2 mb-1">
+<h4 class="font-label-md text-label-md text-on-surface">Truth Guard Verification</h4>
+<span class="px-2 py-0.5 bg-tier-pro-plus/10 text-tier-pro-plus rounded-full font-label-sm text-label-sm">Pro+</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Require manual verification when AI hallucinates unsupported skills.</p>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer" id="toggle_truth" name="toggle_truth" type="checkbox">
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-gray-300 cursor-pointer" for="toggle_truth"></label>
+</div>
+</div>
+</div>
+</section>
+<!-- Notifications Section -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg">
+<div class="flex items-center space-x-3 mb-6">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl">notifications</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Notifications</h3>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-md border-b border-outline-variant/50">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-1">Application Updates</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Receive alerts when tracked applications change status.</p>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer" id="toggle_app" name="toggle_app" type="checkbox">
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-gray-300 cursor-pointer" for="toggle_app"></label>
+</div>
+</div>
+<div class="flex items-center justify-between p-md">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-1">Weekly Digest</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">A summary of your AI generations and match rates.</p>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer" id="toggle_digest" name="toggle_digest" type="checkbox">
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-gray-300 cursor-pointer" for="toggle_digest"></label>
+</div>
+</div>
+</div>
+</section>
+<div class="flex justify-end pt-md">
+<button class="px-6 py-2 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-container transition-colors duration-200 shadow-sm scale-98 active:scale-95">
+                            Save Preferences
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

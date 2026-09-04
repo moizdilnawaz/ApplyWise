@@ -1,0 +1,298 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ApplyWise AI - Profile Generation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#001e2f",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed": "#dce2f7",
+                      "tertiary-fixed-dim": "#89ceff",
+                      "tertiary-fixed": "#c9e6ff",
+                      "on-tertiary": "#ffffff",
+                      "outline-variant": "#c7c4d8",
+                      "ai-glow": "rgba(79, 70, 229, 0.05)",
+                      "on-primary": "#ffffff",
+                      "error": "#ef4444",
+                      "on-error": "#ffffff",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "outline": "#777587",
+                      "primary-container": "#4f46e5",
+                      "secondary": "#575e70",
+                      "on-background": "#191c1d",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-container": "#b8e0ff",
+                      "tertiary": "#004d70",
+                      "tertiary-container": "#006693",
+                      "on-primary-container": "#dad7ff",
+                      "on-secondary-fixed-variant": "#404758",
+                      "surface-bright": "#f8f9fa",
+                      "on-primary-fixed": "#0f0069",
+                      "inverse-on-surface": "#f0f1f2",
+                      "success": "#10b981",
+                      "surface-container-high": "#e7e8e9",
+                      "secondary-container": "#d9dff5",
+                      "on-secondary-container": "#5c6274",
+                      "surface-container": "#edeeef",
+                      "inverse-primary": "#c3c0ff",
+                      "on-surface-variant": "#464555",
+                      "on-secondary": "#ffffff",
+                      "surface-container-low": "#f3f4f5",
+                      "error-container": "#ffdad6",
+                      "primary-fixed": "#e2dfff",
+                      "primary": "#3525cd",
+                      "on-secondary-fixed": "#141b2b",
+                      "warning": "#f59e0b",
+                      "tier-pro": "#4f46e5",
+                      "surface-tint": "#4d44e3",
+                      "secondary-fixed-dim": "#c0c6db",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "surface-dim": "#d9dadb",
+                      "surface-container-highest": "#e1e3e4",
+                      "on-surface": "#191c1d",
+                      "on-tertiary-fixed-variant": "#004c6e",
+                      "tier-pro-plus": "#8b5cf6",
+                      "inverse-surface": "#2e3132",
+                      "background": "#f8f9fa",
+                      "surface-variant": "#e1e3e4",
+                      "surface": "#f8f9fa"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "2xl": "48px",
+                      "sm": "8px",
+                      "xs": "4px",
+                      "sidebar-collapsed": "72px",
+                      "base": "4px",
+                      "xl": "32px",
+                      "sidebar-desktop": "260px",
+                      "max-content": "1280px",
+                      "lg": "24px",
+                      "md": "16px"
+              },
+              "fontFamily": {
+                      "label-sm": ["Geist"],
+                      "headline-lg-mobile": ["Geist"],
+                      "body-sm": ["Inter"],
+                      "display-lg": ["Geist"],
+                      "body-lg": ["Inter"],
+                      "headline-lg": ["Geist"],
+                      "label-md": ["Geist"],
+                      "headline-md": ["Geist"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                      "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .ai-pulse {
+            animation: pulse-border 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse-border {
+            0%, 100% { border-color: rgba(79, 70, 229, 0.2); box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.1); }
+            50% { border-color: rgba(79, 70, 229, 0.6); box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.2); }
+        }
+        .skeleton-shimmer {
+            background: linear-gradient(90deg, #F3F4F6 25%, #E5E7EB 50%, #F3F4F6 75%);
+            background-size: 200% 100%;
+            animation: shimmer 1.5s infinite linear;
+        }
+        @keyframes shimmer {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+        .ai-glow-inner {
+            box-shadow: inset 0 0 12px rgba(79, 70, 229, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen font-sans antialiased overflow-hidden flex items-center justify-center">
+<!-- View 1: Processing State -->
+<div class="w-full max-w-2xl mx-auto p-xl relative transition-opacity duration-500 opacity-100" id="processing-view">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-2xl shadow-[0_20px_40px_rgba(0,0,0,0.08)] backdrop-blur-md relative overflow-hidden ai-glow-inner">
+<div class="absolute inset-0 bg-gradient-to-br from-ai-glow to-transparent opacity-50"></div>
+<div class="relative z-10 flex flex-col items-center text-center space-y-lg">
+<div class="relative flex items-center justify-center w-16 h-16 rounded-full bg-surface-container border border-outline-variant ai-pulse">
+<span class="material-symbols-outlined text-primary font-headline-lg" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+<div class="absolute -bottom-2 -right-2 w-6 h-6 rounded-full bg-primary border-2 border-surface-container-lowest flex items-center justify-center skeleton-shimmer">
+<span class="w-2 h-2 rounded-full bg-white"></span>
+</div>
+</div>
+<div class="space-y-sm">
+<h2 class="font-headline-lg text-headline-lg text-on-background">Synthesizing Career DNA</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Analyzing your trajectory against 2.4M successful profiles...</p>
+</div>
+<div class="w-full max-w-md space-y-md mt-lg">
+<!-- Progress Item 1 -->
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-md">
+<span class="material-symbols-outlined text-success" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Structuring Work History</span>
+</div>
+<span class="font-label-sm text-label-sm text-success">Complete</span>
+</div>
+<!-- Progress Item 2 -->
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-md">
+<span class="material-symbols-outlined text-success" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Extracting Core Competencies</span>
+</div>
+<span class="font-label-sm text-label-sm text-success">Complete</span>
+</div>
+<!-- Progress Item 3 (Active) -->
+<div class="flex items-center justify-between p-sm -mx-sm rounded-lg bg-surface-container-low border border-outline-variant ai-pulse">
+<div class="flex items-center space-x-md">
+<div class="w-6 h-6 rounded-full border-2 border-primary border-t-transparent animate-spin ml-1"></div>
+<span class="font-body-md text-body-md text-primary font-medium">Calibrating Impact Metrics</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary">Processing</span>
+</div>
+<!-- Progress Item 4 (Pending) -->
+<div class="flex items-center justify-between opacity-50">
+<div class="flex items-center space-x-md">
+<span class="material-symbols-outlined text-outline">radio_button_unchecked</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Generating Gap Analysis</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Pending</span>
+</div>
+</div>
+<div class="w-full h-1 bg-surface-container-high rounded-full overflow-hidden mt-xl">
+<div class="h-full bg-gradient-to-r from-primary to-tier-pro-plus w-3/4 transition-all duration-1000 ease-in-out"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- View 2: Success State (Initially Hidden) -->
+<div class="w-full max-w-4xl mx-auto p-xl hidden opacity-0 transition-opacity duration-500" id="success-view">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_20px_40px_rgba(0,0,0,0.08)] overflow-hidden">
+<!-- Header Section -->
+<div class="bg-surface-bright border-b border-outline-variant p-xl flex flex-col md:flex-row items-center justify-between gap-lg">
+<div class="flex items-center gap-lg">
+<div class="w-20 h-20 rounded-full bg-surface-container-high border-2 border-outline-variant overflow-hidden relative shadow-sm">
+<img class="object-cover w-full h-full" data-alt="A professional headshot of a person looking confident, isolated on a clean white background. High key lighting, sharp focus, modern corporate aesthetic. Professional attire, subtle smile. High resolution, elite quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQGAvv7lZtxO4OwLhien-yLK_PabG1dHvnz8YDxrR3Rrtz5DtifIWSqJQDRg7Oyz_Id58S_nePj9yUuycl1Byt9L828mLIEWf84Iz0JQtgbvO8HRj0Y79SrapJYbk3LJyKS1jrA1Jd3n86Ugk0R85api_83LY-zoJQF66_JZq5qjudjvSa6MGbwg-g15Krl2-D7B0nN8Kubj-tZGAGHTVXfwb3P1ParIlk66B6QfD4sVsu8pQ5cHwd">
+<div class="absolute bottom-0 right-0 w-6 h-6 bg-success rounded-full border-2 border-surface-container-lowest flex items-center justify-center">
+<span class="material-symbols-outlined text-on-error text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div>
+<h1 class="font-display-lg text-display-lg text-on-background">Profile Generated</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-sm">ApplyWise Engine has structured your professional identity.</p>
+</div>
+</div>
+<!-- Circular Completion Gauge -->
+<div class="relative w-24 h-24 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90" viewBox="0 0 36 36">
+<path class="text-surface-container-high" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3"></path>
+<path class="text-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="82, 100" stroke-width="3"></path>
+</svg>
+<div class="absolute flex flex-col items-center justify-center">
+<span class="font-headline-md text-headline-md font-bold text-on-background">82%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Ready</span>
+</div>
+</div>
+</div>
+<!-- Content Bento Grid -->
+<div class="p-xl grid grid-cols-1 md:grid-cols-3 gap-md bg-background">
+<!-- Stats Column -->
+<div class="md:col-span-1 space-y-md">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md flex items-center gap-md hover:bg-surface hover:border-outline transition-all duration-200 shadow-sm cursor-default">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">work</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md font-bold text-on-background">4</div>
+<div class="font-label-md text-label-md text-on-surface-variant">Roles Analyzed</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md flex items-center gap-md hover:bg-surface hover:border-outline transition-all duration-200 shadow-sm cursor-default">
+<div class="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md font-bold text-on-background">18</div>
+<div class="font-label-md text-label-md text-on-surface-variant">Hard Skills Verified</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md flex items-center gap-md hover:bg-surface hover:border-outline transition-all duration-200 shadow-sm cursor-default">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md font-bold text-on-background">6</div>
+<div class="font-label-md text-label-md text-on-surface-variant">Impact Metrics Extracted</div>
+</div>
+</div>
+</div>
+<!-- Main Action Column -->
+<div class="md:col-span-2 bg-surface-container-lowest border border-outline-variant rounded-lg p-xl flex flex-col justify-between relative shadow-sm">
+<div class="absolute top-0 right-0 p-md opacity-20">
+<span class="material-symbols-outlined text-display-lg" style="font-size: 120px;">radar</span>
+</div>
+<div class="relative z-10 space-y-md">
+<div class="inline-flex items-center gap-xs px-2 py-1 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm uppercase tracking-wide">
+<span class="material-symbols-outlined text-[14px]">insights</span> System Recommendation
+                        </div>
+<h3 class="font-headline-lg text-headline-lg text-on-background max-w-sm">Your profile is calibrated for Senior Product Roles.</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+                            We've mapped your 18 skills against current market demand. You have a high match probability for Technical PM and Growth PM positions.
+                        </p>
+</div>
+<div class="mt-xl relative z-10">
+<button class="bg-primary hover:bg-surface-tint text-on-primary font-label-md text-label-md px-xl py-lg rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.1)] transition-transform duration-200 active:scale-98 flex items-center gap-sm">
+                            Target My First Job
+                            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+        // Simple simulation to switch views for demonstration
+        setTimeout(() => {
+            const processingView = document.getElementById('processing-view');
+            const successView = document.getElementById('success-view');
+            
+            processingView.classList.remove('opacity-100');
+            processingView.classList.add('opacity-0');
+            
+            setTimeout(() => {
+                processingView.classList.add('hidden');
+                successView.classList.remove('hidden');
+                
+                // Small delay to allow display:block to apply before animating opacity
+                setTimeout(() => {
+                    successView.classList.remove('opacity-0');
+                    successView.classList.add('opacity-100');
+                }, 50);
+            }, 500); // Wait for fade out
+        }, 3500); // Switch after 3.5 seconds
+    </script>
+</body></html>

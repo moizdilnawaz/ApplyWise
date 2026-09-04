@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Career Coach - ApplyWise</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#2e3132",
+                        "surface-tint": "#4d44e3",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#d9dff5",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#67f4b7",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#c3c0ff",
+                        "primary": "#3525cd",
+                        "outline": "#777587",
+                        "inverse-on-surface": "#f0f1f2",
+                        "secondary-fixed-dim": "#c0c6db",
+                        "surface-bright": "#f8f9fa",
+                        "surface-container-high": "#e7e8e9",
+                        "error": "#ba1a1a",
+                        "primary-container": "#4f46e5",
+                        "surface-container-low": "#f3f4f5",
+                        "tertiary-container": "#006e4b",
+                        "surface-container": "#edeeef",
+                        "on-primary-fixed": "#0f0069",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#f8f9fa",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#002113",
+                        "tertiary": "#005338",
+                        "on-background": "#191c1d",
+                        "secondary": "#575e70",
+                        "surface-dim": "#d9dadb",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#141b2b",
+                        "on-surface": "#191c1d",
+                        "outline-variant": "#c7c4d8",
+                        "secondary-fixed": "#dce2f7",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary-fixed": "#6ffbbe",
+                        "surface-variant": "#e1e3e4",
+                        "on-secondary-fixed-variant": "#404758",
+                        "on-secondary-container": "#5c6274",
+                        "on-primary-container": "#dad7ff",
+                        "surface": "#f8f9fa",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#464555",
+                        "primary-fixed": "#e2dfff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "3xl": "64px",
+                        "2xl": "48px",
+                        "sidebar-collapsed": "72px",
+                        "sidebar-width": "260px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter"],
+                        "headline-md": ["Geist"],
+                        "label-md": ["Geist"],
+                        "headline-lg": ["Geist"],
+                        "display-lg": ["Geist"],
+                        "label-sm": ["Geist"],
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Geist"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "1", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Custom scrollbar for inner panes to maintain clean look */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: #e1e3e4;
+            border-radius: 10px;
+        }
+        .custom-scrollbar:hover::-webkit-scrollbar-thumb {
+            background-color: #c7c4d8;
+        }
+        
+        /* Soft AI glow effect */
+        .ai-glow-border {
+            position: relative;
+        }
+        .ai-glow-border::before {
+            content: '';
+            position: absolute;
+            top: -1px; left: -1px; right: -1px; bottom: -1px;
+            background: linear-gradient(45deg, #4f46e5, transparent, #67f4b7);
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0.15;
+            transition: opacity 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md h-screen w-screen overflow-hidden flex antialiased">
+<!-- Shared Component: SideNavBar -->
+<nav class="fixed left-0 top-0 h-full w-sidebar-width bg-surface-bright dark:bg-inverse-surface border-r border-outline-variant dark:border-outline shadow-sm flex flex-col py-lg px-md z-50">
+<!-- Brand -->
+<div class="mb-2xl px-sm flex items-center gap-sm">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">work</span>
+</div>
+<div>
+<h1 class="text-headline-md font-headline-md font-semibold text-primary dark:text-inverse-primary tracking-tight">ApplyWise</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mt-1">AI Job OS</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<div class="flex-1 flex flex-col gap-xs overflow-y-auto custom-scrollbar">
+<!-- Inactive -->
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-secondary-fixed-variant hover:text-primary hover:bg-surface-container-high transition-all duration-200 ease-out" href="#">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-secondary-fixed-variant hover:text-primary hover:bg-surface-container-high transition-all duration-200 ease-out" href="#">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-secondary-fixed-variant hover:text-primary hover:bg-surface-container-high transition-all duration-200 ease-out" href="#">
+<span class="material-symbols-outlined text-[20px]">description</span>
+<span class="font-label-md text-label-md">My Resumes</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-secondary-fixed-variant hover:text-primary hover:bg-surface-container-high transition-all duration-200 ease-out" href="#">
+<span class="material-symbols-outlined text-[20px]">auto_awesome</span>
+<span class="font-label-md text-label-md">Studio</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-secondary-fixed-variant hover:text-primary hover:bg-surface-container-high transition-all duration-200 ease-out" href="#">
+<span class="material-symbols-outlined text-[20px]">insights</span>
+<span class="font-label-md text-label-md">Matcher</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-secondary-fixed-variant hover:text-primary hover:bg-surface-container-high transition-all duration-200 ease-out" href="#">
+<span class="material-symbols-outlined text-[20px]">work</span>
+<span class="font-label-md text-label-md">Applications</span>
+</a>
+<!-- Active -->
+<a class="flex items-center gap-md px-md py-sm rounded-lg bg-primary/5 text-primary border-l-2 border-primary font-medium transition-all duration-200 ease-out" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">psychology</span>
+<span class="font-label-md text-label-md">Coach</span>
+</a>
+<!-- Inactive -->
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-secondary-fixed-variant hover:text-primary hover:bg-surface-container-high transition-all duration-200 ease-out" href="#">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+<span class="font-label-md text-label-md">Interview Prep</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-secondary-fixed-variant hover:text-primary hover:bg-surface-container-high transition-all duration-200 ease-out" href="#">
+<span class="material-symbols-outlined text-[20px]">style</span>
+<span class="font-label-md text-label-md">Templates</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-secondary-fixed-variant hover:text-primary hover:bg-surface-container-high transition-all duration-200 ease-out mt-auto" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+</div>
+<!-- CTA -->
+<button class="mt-lg w-full py-md px-md bg-primary-container text-on-primary rounded-xl font-label-md text-label-md hover:opacity-90 transition-opacity shadow-[inset_0_1px_0_rgba(255,255,255,0.2)] flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined text-[18px]">add</span>
+            New Application
+        </button>
+</nav>
+<!-- Main Content Wrapper (Accounts for Sidebar) -->
+<div class="ml-[260px] flex-1 flex flex-col h-full bg-background relative">
+<!-- Shared Component: TopAppBar -->
+<header class="fixed top-0 right-0 w-[calc(100%-260px)] h-16 bg-surface/80 backdrop-blur-md dark:bg-on-background/80 border-b border-outline-variant/50 flex justify-between items-center px-lg z-40">
+<!-- Search (on_left) -->
+<div class="flex-1 flex items-center">
+<div class="relative w-96 group">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant group-focus-within:text-primary transition-colors text-[20px] pointer-events-none">search</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-full py-2 pl-xl pr-md font-body-sm text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" placeholder="Search insights, companies..." type="text"/>
+</div>
+</div>
+<!-- Actions & Profile -->
+<div class="flex items-center gap-lg">
+<div class="flex items-center gap-sm text-on-surface-variant">
+<button class="w-10 h-10 rounded-full hover:bg-surface-container-highest flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container-highest flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+</div>
+<button class="px-md py-2 border border-outline-variant rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container-lowest transition-colors shadow-sm">
+                    Upgrade Plan
+                </button>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest border border-outline-variant overflow-hidden cursor-pointer hover:opacity-80 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a young professional in a modern office setting, bright lighting, soft depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlYwRDuZld2vkkCDC_Pc-0rJEy4_MwOWeJnQKyK1bzvPhv-UcBKpxlgs6lpaSlaoVtKe1-PJBmx9Z0bWHTBSTELazSTQlBMTwtY338Qh5KDyoUOMgL3Rw2dDj3bcNf6SpoB5sWhat9T6-uyt880WYpj-L0NNxkwjJXmOnWuvFaV3WORrKbf6uQTlqkMUqEBfAsZHRkl_gUY5PJ2XFtTbYP0zc2wygfP3asuNjR0Nf3LOB1LWbhXrYt"/>
+</div>
+</div>
+</header>
+<!-- Page Content: Split Pane Layout -->
+<main class="flex-1 mt-16 flex overflow-hidden">
+<!-- Left Pane: History & Topics -->
+<aside class="w-[280px] bg-surface-bright border-r border-outline-variant/50 flex flex-col h-full z-10 flex-shrink-0">
+<div class="p-lg pb-md border-b border-outline-variant/30">
+<h2 class="font-headline-md text-body-lg font-semibold text-on-surface mb-md">Chat History</h2>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/50 rounded-lg py-1.5 pl-xl pr-sm font-body-sm text-body-sm focus:outline-none focus:border-primary transition-all" placeholder="Search topics..." type="text"/>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto custom-scrollbar p-md flex flex-col gap-lg">
+<!-- Categories -->
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-sm px-sm">Categories</h3>
+<div class="flex flex-wrap gap-xs">
+<button class="px-3 py-1.5 bg-surface-container-lowest border border-outline-variant rounded-full font-body-sm text-[13px] text-on-surface hover:border-primary hover:text-primary transition-colors">Salary Negotiation</button>
+<button class="px-3 py-1.5 bg-surface-container-lowest border border-outline-variant rounded-full font-body-sm text-[13px] text-on-surface hover:border-primary hover:text-primary transition-colors">Career Pivot</button>
+<button class="px-3 py-1.5 bg-surface-container-lowest border border-outline-variant rounded-full font-body-sm text-[13px] text-on-surface hover:border-primary hover:text-primary transition-colors">Networking</button>
+<button class="px-3 py-1.5 bg-surface-container-lowest border border-outline-variant rounded-full font-body-sm text-[13px] text-on-surface hover:border-primary hover:text-primary transition-colors">Branding</button>
+</div>
+</div>
+<!-- Recent Chats -->
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-sm px-sm">Recent</h3>
+<div class="flex flex-col gap-xs">
+<button class="text-left px-sm py-2 rounded-lg bg-surface-container-high/50 text-on-surface flex items-start gap-sm group">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant mt-0.5 group-hover:text-primary">chat_bubble</span>
+<div class="overflow-hidden">
+<p class="font-label-md text-[14px] truncate">Microsoft Offer Review</p>
+<p class="font-body-sm text-[12px] text-on-surface-variant truncate">Analyzing comp package vs market...</p>
+</div>
+</button>
+<button class="text-left px-sm py-2 rounded-lg hover:bg-surface-container-highest text-on-surface flex items-start gap-sm transition-colors group">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant mt-0.5 group-hover:text-primary">chat_bubble</span>
+<div class="overflow-hidden">
+<p class="font-label-md text-[14px] truncate">Senior Dev Growth Path</p>
+<p class="font-body-sm text-[12px] text-on-surface-variant truncate">Mapping out required skills for staff level...</p>
+</div>
+</button>
+<button class="text-left px-sm py-2 rounded-lg hover:bg-surface-container-highest text-on-surface flex items-start gap-sm transition-colors group">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant mt-0.5 group-hover:text-primary">chat_bubble</span>
+<div class="overflow-hidden">
+<p class="font-label-md text-[14px] truncate">Optimizing LinkedIn for AI</p>
+<p class="font-body-sm text-[12px] text-on-surface-variant truncate">Rewriting summary to highlight ML expertise...</p>
+</div>
+</button>
+</div>
+</div>
+</div>
+</aside>
+<!-- Center Pane: Chat Area -->
+<section class="flex-1 bg-surface-container-lowest flex flex-col h-full relative">
+<!-- Chat Header -->
+<div class="p-lg border-b border-outline-variant/30 bg-surface-container-lowest/90 backdrop-blur sticky top-0 z-10 flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-primary-container to-tertiary-container flex items-center justify-center text-on-primary shadow-sm relative">
+<span class="material-symbols-outlined text-[24px]">psychology</span>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-tertiary-fixed rounded-full border-2 border-surface-container-lowest"></div>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface flex items-center gap-xs">
+                                Coach Aura
+                                <span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Your 24/7 mentor for career strategy &amp; negotiation.</p>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container-highest flex items-center justify-center text-on-surface-variant transition-colors border border-transparent hover:border-outline-variant">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+<!-- Messages Area -->
+<div class="flex-1 overflow-y-auto custom-scrollbar p-lg flex flex-col gap-lg pb-32">
+<!-- Context Indicator -->
+<div class="flex justify-center mb-md">
+<span class="px-md py-1 bg-surface-container-high rounded-full font-label-sm text-[11px] text-on-surface-variant uppercase tracking-widest">Today, 9:41 AM</span>
+</div>
+<!-- User Message -->
+<div class="flex justify-end group">
+<div class="max-w-[80%] flex flex-col items-end gap-1">
+<div class="bg-surface-container-high text-on-surface p-md rounded-2xl rounded-tr-sm shadow-sm border border-outline-variant/50 font-body-md text-body-md leading-relaxed">
+                                I have my annual review coming up next week. I feel like I've taken on a lot more responsibility lately.
+                            </div>
+</div>
+</div>
+<!-- Coach Message -->
+<div class="flex justify-start gap-md group">
+<div class="w-8 h-8 rounded-full bg-gradient-to-br from-primary-container to-tertiary-container flex items-center justify-center text-on-primary flex-shrink-0 mt-1">
+<span class="material-symbols-outlined text-[16px]">psychology</span>
+</div>
+<div class="max-w-[80%] flex flex-col items-start gap-1">
+<div class="font-label-sm text-[12px] text-on-surface-variant ml-1">Coach Aura</div>
+<div class="bg-surface-bright text-on-surface p-md rounded-2xl rounded-tl-sm shadow-sm border border-outline-variant/50 font-body-md text-body-md leading-relaxed ai-glow-border">
+                                I've analyzed your current trajectory alongside recent market data. Based on your 18 mapped skills and 4 years of experience, you're currently <strong class="text-error font-medium">15% under-market</strong> for your expanded role scope.<br/><br/>
+                                Would you like to draft a negotiation strategy for your upcoming review? We can simulate the conversation or build a data-backed case document.
+                            </div>
+<!-- Suggested Actions (Chips) -->
+<div class="flex flex-wrap gap-sm mt-2">
+<button class="px-md py-1.5 bg-surface-container-lowest border border-primary text-primary rounded-full font-label-sm text-[13px] hover:bg-primary/5 transition-colors flex items-center gap-xs shadow-sm">
+<span class="material-symbols-outlined text-[14px]">edit_document</span>
+                                    Draft Strategy Doc
+                                </button>
+<button class="px-md py-1.5 bg-surface-container-lowest border border-outline-variant text-on-surface rounded-full font-label-sm text-[13px] hover:bg-surface-container-high transition-colors flex items-center gap-xs shadow-sm">
+<span class="material-symbols-outlined text-[14px]">record_voice_over</span>
+                                    Simulate Conversation
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Input Area (Fixed to bottom of pane) -->
+<div class="absolute bottom-0 left-0 right-0 p-lg bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest to-transparent pt-xl">
+<div class="relative max-w-4xl mx-auto flex flex-col bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_4px_24px_-4px_rgba(0,0,0,0.05)] focus-within:border-primary focus-within:ring-1 focus-within:ring-primary transition-all">
+<textarea class="w-full bg-transparent border-none resize-none p-md pb-12 font-body-md text-body-md focus:ring-0 text-on-surface placeholder:text-on-surface-variant custom-scrollbar" placeholder="Ask anything about your career..." rows="2"></textarea>
+<div class="absolute bottom-sm left-sm right-sm flex justify-between items-center bg-surface-container-lowest">
+<div class="flex items-center gap-xs text-on-surface-variant">
+<button class="w-9 h-9 rounded-lg hover:bg-surface-container-highest flex items-center justify-center transition-colors" title="Attach Context">
+<span class="material-symbols-outlined text-[20px]">attach_file</span>
+</button>
+<button class="w-9 h-9 rounded-lg hover:bg-surface-container-highest flex items-center justify-center transition-colors" title="Voice Input">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</button>
+<div class="h-4 w-px bg-outline-variant mx-1"></div>
+<button class="px-2 py-1 rounded border border-outline-variant/50 text-[11px] font-label-sm flex items-center gap-1 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[14px]">description</span>
+                                    Current Resume
+                                </button>
+</div>
+<button class="w-9 h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center hover:opacity-90 transition-opacity shadow-sm">
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</div>
+<div class="text-center mt-2">
+<span class="font-body-sm text-[11px] text-on-surface-variant">AI can make mistakes. Consider verifying critical career decisions.</span>
+</div>
+</div>
+</section>
+<!-- Right Pane: Insights & Actions (Bento Grid Style) -->
+<aside class="w-[320px] bg-surface border-l border-outline-variant/50 overflow-y-auto custom-scrollbar p-lg flex flex-col gap-lg z-10 flex-shrink-0">
+<!-- Career Health Widget (Glassmorphism inspired) -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-md shadow-sm relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-2xl -mr-10 -mt-10 pointer-events-none"></div>
+<h3 class="font-label-md text-label-md text-on-surface flex items-center gap-sm mb-md">
+<span class="material-symbols-outlined text-primary text-[18px]">monitoring</span>
+                        Career Health
+                    </h3>
+<div class="flex items-end justify-between mb-2">
+<div>
+<span class="font-display-lg text-display-lg text-on-surface">82</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/100</span>
+</div>
+<div class="flex items-center gap-1 text-tertiary font-label-sm text-label-sm bg-tertiary-fixed-dim/20 px-2 py-1 rounded-md mb-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+                            +4 pts
+                        </div>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-1.5 mb-md overflow-hidden">
+<div class="bg-primary h-1.5 rounded-full" style="width: 82%"></div>
+</div>
+<div class="grid grid-cols-2 gap-xs">
+<div class="bg-surface-bright p-sm rounded-lg border border-outline-variant/30">
+<div class="font-label-sm text-[11px] text-on-surface-variant uppercase mb-1">Market Value</div>
+<div class="font-label-md text-[13px] text-error font-medium flex items-center gap-1">
+                                -15% Gap
+                            </div>
+</div>
+<div class="bg-surface-bright p-sm rounded-lg border border-outline-variant/30">
+<div class="font-label-sm text-[11px] text-on-surface-variant uppercase mb-1">Skill Relevancy</div>
+<div class="font-label-md text-[13px] text-tertiary font-medium">
+                                High (94%)
+                            </div>
+</div>
+</div>
+</div>
+<!-- Quick Actions Grid -->
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-sm px-1">Quick Actions</h3>
+<div class="grid grid-cols-1 gap-sm">
+<button class="bg-surface-container-lowest border border-outline-variant rounded-xl p-3 flex items-center gap-md hover:border-primary hover:shadow-sm transition-all text-left group">
+<div class="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</div>
+<div>
+<div class="font-label-md text-[14px] text-on-surface">Draft Resignation</div>
+<div class="font-body-sm text-[12px] text-on-surface-variant">Professional &amp; compliant</div>
+</div>
+</button>
+<button class="bg-surface-container-lowest border border-outline-variant rounded-xl p-3 flex items-center gap-md hover:border-primary hover:shadow-sm transition-all text-left group">
+<div class="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">assignment_turned_in</span>
+</div>
+<div>
+<div class="font-label-md text-[14px] text-on-surface">Review Offer</div>
+<div class="font-body-sm text-[12px] text-on-surface-variant">Analyze comp vs market</div>
+</div>
+</button>
+<button class="bg-surface-container-lowest border border-outline-variant rounded-xl p-3 flex items-center gap-md hover:border-primary hover:shadow-sm transition-all text-left group">
+<div class="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">forum</span>
+</div>
+<div>
+<div class="font-label-md text-[14px] text-on-surface">Simulate 1-on-1</div>
+<div class="font-body-sm text-[12px] text-on-surface-variant">Practice difficult talks</div>
+</div>
+</button>
+</div>
+</div>
+<!-- Resources Contextual -->
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-sm px-1 flex items-center justify-between">
+                        Suggested Reading
+                        <span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+</h3>
+<div class="flex flex-col gap-sm">
+<!-- Resource Card -->
+<a class="group flex gap-md p-2 -mx-2 rounded-lg hover:bg-surface-container-highest transition-colors" href="#">
+<div class="w-16 h-12 rounded bg-surface-dim overflow-hidden flex-shrink-0 border border-outline-variant/50">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Close up of a professional in a meeting, focused expression, blurred modern office background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRxZ8HVVZsCRC6zifr6RCVI8bTQIB7-q4CXT4rzAUaXnCb5CiDF8D7p1GuJu-uFN6mTixqfc3_3oZ1EfM6FlvDRbEQD4crTuxaKdoAjLnF2mtlkgVVJrzCWWjV9PmzG9TiNZ29zUe--Zqq7u1j03FwdEn7HOE_rJjFwOvyOJl0tCL6NmNUIjgdSrE3odvcB3lfiVl37jTdzwVt2fn7BWdC8DKEkjOUYLpTigbABHHu16ExhKpe0Ybg"/>
+</div>
+<div class="flex flex-col justify-center">
+<div class="font-label-md text-[13px] text-on-surface group-hover:text-primary transition-colors line-clamp-2 leading-tight">The Tech Professional's Guide to Salary Negotiation</div>
+</div>
+</a>
+<!-- Resource Card -->
+<a class="group flex gap-md p-2 -mx-2 rounded-lg hover:bg-surface-container-highest transition-colors" href="#">
+<div class="w-16 h-12 rounded bg-surface-dim overflow-hidden flex-shrink-0 border border-outline-variant/50">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Two people having a discussion across a modern desk, natural light, professional setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNEZG9aRh43teeXeEMZSEaA21CMq7CTU_6RB4wHyp5s53eUdbHJH-a4EZRRWTWZBnRLEiOd7Dpmuf9QFPuuMjHik7JGFhJxQKfNWGqSOp_Qj40RiVmrqCWzhIUFVPH8IHZ8yD_x-QSwi-ylnGcgBJOABKnysG8BG51rVDHSFNijzQ0CxUwnPl2qmvYhizcoUdY5RJPLcciFIVguiueCOiNIzBPt9roeGhU0gCbyeOugb9FPA08h0QZ"/>
+</div>
+<div class="flex flex-col justify-center">
+<div class="font-label-md text-[13px] text-on-surface group-hover:text-primary transition-colors line-clamp-2 leading-tight">Navigating Annual Reviews: A Framework</div>
+</div>
+</a>
+</div>
+</div>
+</aside>
+</main>
+</div>
+</body></html>

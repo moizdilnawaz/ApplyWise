@@ -1,0 +1,389 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ApplyWise - Experience Verification</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f0f1f2",
+                    "error": "#ba1a1a",
+                    "on-primary-container": "#dad7ff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#f8f9fa",
+                    "background": "#f8f9fa",
+                    "secondary-fixed": "#dce2f7",
+                    "primary-fixed": "#e2dfff",
+                    "on-tertiary": "#ffffff",
+                    "primary-container": "#4f46e5",
+                    "on-background": "#191c1d",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "primary": "#3525cd",
+                    "on-secondary-fixed": "#141b2b",
+                    "tertiary-fixed": "#6ffbbe",
+                    "tertiary-container": "#006e4b",
+                    "on-error": "#ffffff",
+                    "tertiary": "#005338",
+                    "on-surface-variant": "#464555",
+                    "surface-dim": "#d9dadb",
+                    "surface": "#f8f9fa",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#4d44e3",
+                    "surface-container-highest": "#e1e3e4",
+                    "surface-variant": "#e1e3e4",
+                    "on-secondary-container": "#5c6274",
+                    "tertiary-fixed-dim": "#4edea3",
+                    "on-tertiary-fixed": "#002113",
+                    "on-surface": "#191c1d",
+                    "surface-container-low": "#f3f4f5",
+                    "on-secondary-fixed-variant": "#404758",
+                    "outline": "#777587",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#edeeef",
+                    "secondary-fixed-dim": "#c0c6db",
+                    "on-primary-fixed-variant": "#3323cc",
+                    "on-tertiary-fixed-variant": "#005236",
+                    "surface-container-high": "#e7e8e9",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#d9dff5",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#c3c0ff",
+                    "on-tertiary-container": "#67f4b7",
+                    "outline-variant": "#c7c4d8",
+                    "on-primary-fixed": "#0f0069",
+                    "secondary": "#575e70",
+                    "inverse-surface": "#2e3132"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "2xl": "48px",
+                    "md": "16px",
+                    "gutter": "24px",
+                    "3xl": "64px",
+                    "sm": "8px",
+                    "unit": "4px",
+                    "sidebar-width": "260px",
+                    "xl": "32px",
+                    "lg": "24px",
+                    "xs": "4px",
+                    "container-max": "1280px",
+                    "sidebar-collapsed": "72px"
+            },
+            "fontFamily": {
+                    "body-sm": ["Inter"],
+                    "label-md": ["Geist"],
+                    "label-sm": ["Geist"],
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Geist"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Geist"],
+                    "headline-md": ["Geist"],
+                    "headline-lg": ["Geist"]
+            },
+            "fontSize": {
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "1", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background-color: #E5E7EB; border-radius: 20px; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md custom-scrollbar antialiased h-screen flex overflow-hidden">
+<!-- TopNavBar (Rendered normally, no structural changes) -->
+<!-- However, since this is a highly focused sub-task/transactional screen, the prompt requires "reusing the TopNavBar and Sidebar". 
+         Wait, "Automatic Suppression: You MUST exclude the navigation shell if the page intent is: Linear/Transactional". 
+         BUT, "Reuse the Sidebar and TopNavBar components." -> The prompt explicitly asked to reuse them. I will follow the explicit instruction to reuse, but adapt it to be a focused view if possible, or just render it standard. Given "Reuse... components", I'll render them standard as requested. -->
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-full w-sidebar-width bg-surface-container-low border-r border-outline-variant flex flex-col h-full py-lg hidden md:flex z-50">
+<div class="px-lg pb-md mb-md border-b border-outline-variant/30 flex items-center gap-md">
+<div class="h-10 w-10 bg-primary-container rounded-lg flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">work</span>
+</div>
+<div>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">ApplyWise</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">AI Career Suite</p>
+</div>
+</div>
+<nav class="flex-1 px-md overflow-y-auto custom-scrollbar flex flex-col gap-unit">
+<!-- Matcher is active based on intent (Job Matcher requirement verification) -->
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-label-md text-label-md">My Resumes</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-md text-label-md">Studio</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg bg-primary-fixed-dim/5 text-primary border-l-2 border-primary font-medium hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">travel_explore</span>
+<span class="font-label-md text-label-md">Matcher</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-label-md text-label-md">Applications</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-label-md text-label-md">Coach</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">video_chat</span>
+<span class="font-label-md text-label-md">Interview Prep</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-label-md text-label-md">Templates</span>
+</a>
+</nav>
+<div class="px-md mt-auto pt-md border-t border-outline-variant/30 flex flex-col gap-sm">
+<button class="w-full py-sm bg-primary-container text-on-primary-container font-label-md text-label-md rounded-xl hover:bg-primary transition-colors flex items-center justify-center gap-sm">
+                Upgrade to Pro
+            </button>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="font-label-md text-label-md">Support</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm mt-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-label-md text-label-md">User Profile</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col md:ml-sidebar-width h-screen overflow-hidden bg-background">
+<!-- TopNavBar -->
+<header class="bg-surface/80 backdrop-blur-md border-b border-outline-variant shadow-sm flex justify-between items-center h-16 px-lg w-full sticky top-0 z-40">
+<div class="flex items-center gap-lg">
+<div class="font-headline-md text-headline-md font-semibold text-on-surface hidden md:block">ApplyWise</div>
+<div class="relative w-64 hidden sm:block focus-within:ring-2 focus-within:ring-primary/20 rounded-full transition-all">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-full font-body-sm text-body-sm text-on-surface focus:ring-0 placeholder:text-outline" placeholder="Search..." type="text">
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="hover:bg-surface-container-highest/50 p-2 rounded-full transition-all text-on-surface-variant relative focus-within:ring-2 focus-within:ring-primary/20">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="px-4 py-2 border border-outline-variant rounded-xl font-label-md text-label-md text-on-surface hover:bg-surface-container-low transition-colors hidden md:block">
+                    AI Shortcut
+                </button>
+<button class="px-4 py-2 bg-primary text-on-primary font-label-md text-label-md rounded-xl hover:bg-primary/90 transition-colors shadow-sm">
+                    New Application
+                </button>
+<img class="w-8 h-8 rounded-full border border-outline-variant object-cover ml-2" data-alt="A small circular avatar of a professional looking directly at the camera, wearing a clean light grey shirt against a bright neutral background. The lighting is soft and studio quality, conveying approachability and competence in a modern business context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkAQu-NoYMi-_fMxJ10Rzy6ix8VC9Of7iXU29HINV2KtiN-5e6rru5UsWTgwaS48S0M0KFOXCZcTECBEH0bcZdFwjrIEFXi1bIInax7-pK_SFbzfqBUFEe0gwYzhtSO3cGxf2fsncDluF5nyYUE8CukJnOyKDHVLRHUetQewTGvL9f21125h2n3zXM9PPbcCXDiQ9JpbFpujZtcmgNQHK1yj7Y64-5vsf3hfOhSSXXMmc7wpmNphdZ">
+</div>
+</header>
+<!-- Canvas -->
+<main class="flex-1 overflow-y-auto custom-scrollbar p-lg md:p-2xl">
+<div class="max-w-container-max mx-auto h-full flex flex-col gap-2xl">
+<!-- Header Section -->
+<div class="flex flex-col gap-sm">
+<div class="flex items-center gap-md">
+<button class="text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface font-semibold">Verify Your Experience</h2>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant ml-10">ApplyWise only adds experience you confirm.</p>
+</div>
+<!-- Main Verification Flow Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+<!-- Left Column: The Question & Options (Focused Interactive Area) -->
+<div class="lg:col-span-8 flex flex-col gap-lg">
+<!-- Target Requirement Banner -->
+<div class="bg-surface border border-outline-variant rounded-xl p-md flex items-center gap-md shadow-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">target</span>
+</div>
+<div class="flex-1">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Target Requirement</p>
+<p class="font-label-md text-label-md text-on-surface">AWS (Amazon Web Services)</p>
+</div>
+<span class="px-3 py-1 bg-tertiary-container/10 text-tertiary border border-tertiary/20 rounded-full font-label-sm text-label-sm flex items-center gap-unit">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+                                Must Have
+                            </span>
+</div>
+<!-- The Question Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg shadow-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-lg">Do you have AWS experience that isn't currently represented in your resume?</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+<!-- Option 1 (Selected/Active State Demo) -->
+<button class="flex flex-col items-center justify-center gap-sm p-xl rounded-xl border-2 border-primary bg-primary-fixed-dim/5 text-center transition-all shadow-sm hover:shadow-md">
+<span class="material-symbols-outlined text-primary text-[32px]">business</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Yes — Professional Experience</span>
+</button>
+<!-- Option 2 -->
+<button class="flex flex-col items-center justify-center gap-sm p-xl rounded-xl border border-outline-variant bg-surface hover:border-outline hover:bg-surface-container-low transition-all text-center">
+<span class="material-symbols-outlined text-on-surface-variant text-[32px]">school</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Yes — Personal/Academic Project</span>
+</button>
+<!-- Option 3 -->
+<button class="flex flex-col items-center justify-center gap-sm p-xl rounded-xl border border-outline-variant bg-surface hover:border-outline hover:bg-surface-container-low transition-all text-center">
+<span class="material-symbols-outlined text-on-surface-variant text-[32px]">visibility</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Limited Exposure</span>
+</button>
+<!-- Option 4 -->
+<button class="flex flex-col items-center justify-center gap-sm p-xl rounded-xl border border-outline-variant bg-surface hover:border-outline hover:bg-surface-container-low transition-all text-center">
+<span class="material-symbols-outlined text-on-surface-variant text-[32px]">block</span>
+<span class="font-label-md text-label-md text-on-surface-variant">No Experience</span>
+</button>
+</div>
+</div>
+<!-- Verification Form (Conditional Sub-step - Showing as active since Option 1 is selected) -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg shadow-sm border-l-4 border-l-primary relative overflow-hidden">
+<!-- Subtle AI Gradient Accent for processing/intelligence context -->
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent pointer-events-none"></div>
+<div class="relative z-10 flex flex-col gap-lg">
+<div class="flex items-center gap-sm mb-sm">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+<h4 class="font-label-md text-label-md text-primary font-semibold uppercase tracking-wider">Provide Context</h4>
+</div>
+<div class="flex flex-col gap-unit">
+<label class="font-label-md text-label-md text-on-surface">Where did you use AWS?</label>
+<input class="w-full px-4 py-3 bg-surface border border-outline-variant rounded-xl font-body-sm text-body-sm text-on-surface focus:bg-surface-container-lowest focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder:text-outline" placeholder="e.g., Acme Corp, Personal Project" type="text" value="TechNova Solutions">
+</div>
+<div class="flex flex-col gap-unit">
+<label class="font-label-md text-label-md text-on-surface">Which services did you use?</label>
+<div class="flex flex-wrap gap-sm">
+<span class="px-3 py-1.5 bg-primary-container text-on-primary-container rounded-lg font-label-sm text-label-sm flex items-center gap-xs cursor-pointer">
+                                            EC2 <span class="material-symbols-outlined text-[14px]">close</span>
+</span>
+<span class="px-3 py-1.5 bg-primary-container text-on-primary-container rounded-lg font-label-sm text-label-sm flex items-center gap-xs cursor-pointer">
+                                            S3 <span class="material-symbols-outlined text-[14px]">close</span>
+</span>
+<span class="px-3 py-1.5 bg-surface border border-outline-variant text-on-surface-variant rounded-lg font-label-sm text-label-sm hover:border-outline cursor-pointer transition-colors">
+                                            Lambda +
+                                        </span>
+<span class="px-3 py-1.5 bg-surface border border-outline-variant text-on-surface-variant rounded-lg font-label-sm text-label-sm hover:border-outline cursor-pointer transition-colors">
+                                            RDS +
+                                        </span>
+<input class="flex-1 min-w-[120px] bg-transparent border-none text-body-sm font-body-sm focus:ring-0 px-2 placeholder:text-outline" placeholder="Add more..." type="text">
+</div>
+</div>
+<div class="flex flex-col gap-unit">
+<label class="font-label-md text-label-md text-on-surface">What did you build? <span class="text-on-surface-variant font-normal">(Briefly)</span></label>
+<textarea class="w-full px-4 py-3 bg-surface border border-outline-variant rounded-xl font-body-sm text-body-sm text-on-surface focus:bg-surface-container-lowest focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder:text-outline resize-none" rows="3">Architected and deployed a highly available web application infrastructure using EC2 instances behind an Application Load Balancer, with static assets hosted on S3.</textarea>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="flex flex-col gap-unit">
+<label class="font-label-md text-label-md text-on-surface">How long did you use it?</label>
+<select class="w-full px-4 py-3 bg-surface border border-outline-variant rounded-xl font-body-sm text-body-sm text-on-surface focus:bg-surface-container-lowest focus:border-primary focus:ring-1 focus:ring-primary transition-all">
+<option>&lt; 6 months</option>
+<option>6-12 months</option>
+<option selected="">1-2 years</option>
+<option>2+ years</option>
+</select>
+</div>
+<div class="flex flex-col gap-unit">
+<label class="font-label-md text-label-md text-on-surface">Experience Type</label>
+<div class="flex gap-md h-[46px] items-center">
+<label class="flex items-center gap-sm cursor-pointer">
+<input checked="" class="text-primary focus:ring-primary w-4 h-4" name="exp_type" type="radio">
+<span class="font-body-sm text-body-sm text-on-surface">Professional</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer">
+<input class="text-primary focus:ring-primary w-4 h-4" name="exp_type" type="radio">
+<span class="font-body-sm text-body-sm text-on-surface">Project</span>
+</label>
+</div>
+</div>
+</div>
+<div class="mt-md flex justify-end gap-md">
+<button class="px-6 py-2 border border-outline-variant bg-surface text-on-surface rounded-xl font-label-md text-label-md hover:bg-surface-container-low transition-colors">
+                                        Cancel
+                                    </button>
+<button class="px-6 py-2 bg-primary text-on-primary rounded-xl font-label-md text-label-md shadow-sm border border-primary-fixed-dim/20 hover:bg-primary/90 transition-colors">
+                                        Save Verification
+                                    </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Evidence Confirmation & Context -->
+<div class="lg:col-span-4 flex flex-col gap-lg">
+<!-- Evidence Confirmation Card (Example of a completed/pre-filled or summary state) -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm flex flex-col gap-md">
+<div class="flex items-center justify-between border-b border-outline-variant/50 pb-md">
+<h4 class="font-label-md text-label-md text-on-surface font-semibold">Evidence Summary</h4>
+<span class="px-2 py-1 bg-tertiary-container/10 text-tertiary border border-tertiary/20 rounded-full font-label-sm text-label-sm flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                                    Confirmed
+                                </span>
+</div>
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Requirement</span>
+<span class="font-label-sm text-label-sm text-on-surface">AWS</span>
+</div>
+<div class="flex flex-col gap-xs mt-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Details</span>
+<span class="font-body-sm text-body-sm text-on-surface bg-surface-container-low p-sm rounded-lg border border-outline-variant/30">Used in Cloud deployment project. Architected highly available web app...</span>
+</div>
+<div class="flex flex-col gap-xs mt-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Services Confirmed</span>
+<div class="flex gap-unit flex-wrap">
+<span class="px-2 py-1 bg-surface border border-outline-variant rounded-md font-label-sm text-label-sm text-on-surface">EC2</span>
+<span class="px-2 py-1 bg-surface border border-outline-variant rounded-md font-label-sm text-label-sm text-on-surface">S3</span>
+</div>
+</div>
+</div>
+<div class="flex gap-sm mt-sm pt-md border-t border-outline-variant/50">
+<button class="flex-1 py-2 bg-primary text-on-primary rounded-xl font-label-md text-label-md shadow-sm hover:bg-primary/90 transition-colors">
+                                    Confirm
+                                </button>
+<button class="flex-1 py-2 bg-surface border border-outline-variant text-on-surface rounded-xl font-label-md text-label-md hover:bg-surface-container-low transition-colors">
+                                    Edit
+                                </button>
+</div>
+</div>
+<!-- Info/Trust Module -->
+<div class="bg-surface border border-outline-variant rounded-xl p-md flex gap-md shadow-sm">
+<span class="material-symbols-outlined text-primary mt-1">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+<strong class="text-on-surface font-semibold">Notice:</strong> ApplyWise never invents experience. We help you surface relevant skills you've already demonstrated to ensure you pass ATS filters legitimately.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,123 @@
+                                                                                    
+                                                                                    
+    MUHAMMAD     MOIZ                                                               
+                                                                                    
+    Software Engineer | Medical Imaging & Healthcare Systems                        
+    +92 311 8977331 | moiz.dilnawaz@gmail.com | https://www.linkedin.com/in/muhammad-moiz-b57a92110/ | Karachi, Pakistan
+                                                                                    
+    PROFESSIONAL SUMMARY                                                            
+                                                                                    
+    Software Engineer with 4+ years of experience specializing in medical imaging systems, DICOM/PACS solutions, and healthcare
+    interoperability. Proven track record developing radiology workflow automation, HL7 integrations, and full-stack healthcare applications using
+    .NET Core, React.js, and Python. Also builds cross-platform mobile applications using Flutter/Dart. Passionate about AI-powered diagnostic
+    tools, scalable cloud-based imaging infrastructure, and intelligent clinical automation.
+                                                                                    
+    TECHNICAL SKILLS                                                                
+    Programming Languages: C#, Python, JavaScript, Java, C++, Dart                  
+    Backend & Frameworks: .NET Core, ASP.NET Core, REST APIs, Entity Framework, Microservices
+    Frontend: React.js, Next.js, Blazor, Redux, TypeScript                          
+    Mobile Development: Flutter (Dart), React Native, Cross-Platform App Development
+    Medical Imaging & Healthcare: DICOM, PACS, HL7, FHIR, Mirth Connect, Orthanc, DCM4CHEE, Radiology Workflow Systems, Healthcare
+    Interoperability, HIPAA Compliance                                              
+    Databases: SQL Server, PostgreSQL                                               
+    Cloud & DevOps: Git, Docker, Google Cloud Functions, CI/CD                      
+    Automation & AI: Python Automation, Workflow Automation, n8n                    
+                                                                                    
+                                                                                    
+    PROFESSIONAL EXPERIENCE                                                         
+    Medical Imaging Systems Engineer                                                
+    Ax Logica — Remote, Pakistan                                    Mar 2023 – Present
+                                                                                    
+       ● Designed and developed healthcare software systems for radiology and medical imaging workflows, supporting 500+ daily imaging
+         studies across hospital networks.                                          
+       ● Engineered DICOM/PACS solutions for imaging study storage, routing, and management using Orthanc and DCM4CHEE, improving
+         study retrieval speed by 30%.                                              
+       ● Integrated healthcare systems using HL7 standards and Mirth Connect for seamless hospital interoperability, reducing manual data
+         entry errors by 40%.                                                       
+       ● Developed backend APIs and full-stack applications using .NET Core and React.js, enabling real-time radiology report generation and
+         distribution.                                                              
+       ● Built automation systems for radiology workflows including study routing and report processing, eliminating 15+ hours per week of
+         manual tasks.                                                              
+       ● Designed and deployed a DICOM Study Router to intelligently route imaging studies across multi-layered hospital systems with zero
+         downtime.                                                                  
+    Key Projects: Speech Kit (voice transcriber/controller for radiology viewer) · DICOM USB Burner (Blazor) · DICOM DVD Burning Pipeline · Mirth HL7
+    Translation System (ADT/ORM/SIU) · Pediatric Growth Alert System · Cardiac Risk Alerting System · Elfa POS (React.js) · Mobile Chatbot App
+    (Flutter/Dart, cross-platform iOS/Android) · Personal React Native App (self-directed learning project)
+                                                                                    
+    KEY ACHIEVEMENTS                                                                
+                                                                                    
+       ● Improved DICOM/PACS study retrieval speed by 30% by re-architecting imaging storage and routing with Orthanc and DCM4CHEE.
+       ● Cut manual data-entry errors by 40% across hospital systems by building HL7-standard integrations with Mirth Connect.
+       ● Eliminated 15+ hours per week of manual radiology workflow tasks through custom automation tooling.
+       ● Sustained 500+ daily imaging studies in production across hospital networks with zero downtime on the DICOM Study Router.
+       ● Achieved a stable 60 FPS on mid-tier Android and iOS devices while shipping 2 mobile game titles to production at Ciphers Realm.
+       ● Won 1st Place in the Speed Programming Competition, University ACM Chapter.
+                                                                                    
+                                                                                    
+    Senior Game Developer                                                           
+    Ciphers Realm — On-site, Full-time                              Aug 2022 – Jul 2023
+       ● Developed mobile games using Unity Engine with focus on gameplay systems, mechanics, and real-time multiplayer features.
+                                                                                    
+
+--- PAGE ---
+
+                                                                                    
+                                                                                    
+       ● Optimized game performance for mobile platforms, achieving 60 FPS on mid-tier Android and iOS devices.
+       ● Implemented multiplayer networking systems and matchmaking for competitive mobile game experiences; collaborated on level
+         design and architecture, shipping 2 flagship titles to production.         
+    Junior Game Developer                                                           
+    Salsoft Technologies (Pvt) Ltd — Full-time                      Aug 2021 – Jul 2022
+       ● Developed mobile, web, and VR-based game projects using Unity Engine in an Agile development environment, including endless
+                                                                                    
+         runner and casual game mechanics. Contributed to 10+ mobile game titles in total across Salsoft and Ciphers Realm, spanning
+         prototypes, client builds, and shipped releases.                           
+       ● Contributed to interactive audio and podcast-related feature development; participated in sprint planning, code reviews, and
+         production build pipelines.                                                
+    Freelance Software Developer                                                    
+    Self-employed — Remote                                          Jan 2020 – Jun 2020
+       ● Delivered custom software solutions using .NET, .NET Core, React.js, Blazor Server, and Unity for mobile platforms; managed end-to-
+         end project lifecycle including client communication, development, and deployment.
+                                                                                    
+                                                                                    
+    EDUCATION                                                                       
+    Bachelor of Science in Computer Science (BSCS)                                  
+    Muhammad Ali Jinnah University, Karachi                        Graduated: May 2021
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    

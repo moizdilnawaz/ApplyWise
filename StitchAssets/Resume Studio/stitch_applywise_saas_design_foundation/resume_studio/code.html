@@ -1,0 +1,610 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Resume Studio - ApplyWise</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error-container": "#93000a",
+                      "on-primary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#005236",
+                      "inverse-primary": "#c3c0ff",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#4edea3",
+                      "outline-variant": "#c7c4d8",
+                      "on-primary-fixed": "#0f0069",
+                      "on-tertiary-container": "#67f4b7",
+                      "inverse-surface": "#2e3132",
+                      "primary-container": "#4f46e5",
+                      "error-container": "#ffdad6",
+                      "on-surface": "#191c1d",
+                      "surface-variant": "#e1e3e4",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "primary-fixed": "#e2dfff",
+                      "on-background": "#191c1d",
+                      "surface-container-low": "#f3f4f5",
+                      "surface-container-lowest": "#ffffff",
+                      "outline": "#777587",
+                      "on-secondary-fixed": "#141b2b",
+                      "on-secondary-fixed-variant": "#404758",
+                      "surface-bright": "#f8f9fa",
+                      "secondary-container": "#d9dff5",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#f0f1f2",
+                      "surface": "#f8f9fa",
+                      "surface-dim": "#d9dadb",
+                      "tertiary": "#005338",
+                      "surface-container-high": "#e7e8e9",
+                      "surface-container-highest": "#e1e3e4",
+                      "secondary-fixed-dim": "#c0c6db",
+                      "secondary-fixed": "#dce2f7",
+                      "background": "#f8f9fa",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-container": "#dad7ff",
+                      "primary": "#3525cd",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "on-tertiary-fixed": "#002113",
+                      "on-surface-variant": "#464555",
+                      "tertiary-fixed": "#6ffbbe",
+                      "on-secondary-container": "#5c6274",
+                      "on-secondary": "#ffffff",
+                      "tertiary-container": "#006e4b",
+                      "surface-container": "#edeeef",
+                      "surface-tint": "#4d44e3",
+                      "secondary": "#575e70"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "3xl": "64px",
+                      "sidebar-width": "260px",
+                      "xl": "32px",
+                      "2xl": "48px",
+                      "gutter": "24px",
+                      "sm": "8px",
+                      "md": "16px",
+                      "sidebar-collapsed": "72px",
+                      "container-max": "1280px",
+                      "unit": "4px",
+                      "xs": "4px",
+                      "lg": "24px"
+              },
+              "fontFamily": {
+                      "label-sm": [
+                              "Geist"
+                      ],
+                      "label-md": [
+                              "Geist"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Geist"
+                      ],
+                      "headline-lg": [
+                              "Geist"
+                      ],
+                      "headline-md": [
+                              "Geist"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Geist"
+                      ]
+              },
+              "fontSize": {
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.04em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Smooth Scrollbar for panes */
+        .pane-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .pane-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .pane-scroll::-webkit-scrollbar-thumb {
+            background-color: #cbd5e1;
+            border-radius: 10px;
+        }
+        
+        /* AI Accent Animation */
+        @keyframes shimmer {
+            0% { background-position: -1000px 0; }
+            100% { background-position: 1000px 0; }
+        }
+        .ai-border {
+            position: relative;
+        }
+        .ai-border::before {
+            content: '';
+            position: absolute;
+            top: -1px; left: -1px; right: -1px; bottom: -1px;
+            border-radius: 0.5rem;
+            background: linear-gradient(90deg, transparent, rgba(79, 70, 229, 0.5), transparent);
+            background-size: 1000px 100%;
+            animation: shimmer 3s infinite linear;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .ai-border:hover::before {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md h-screen flex overflow-hidden">
+<!-- TopNavBar (Horizontal Shell) - Simplified for workspace view -->
+<nav aria-label="Top Navigation" class="fixed top-0 left-0 right-0 h-16 bg-surface/90 backdrop-blur-md border-b border-outline-variant z-50 flex justify-between items-center px-lg">
+<div class="flex items-center gap-md">
+<!-- Brand -->
+<div class="font-headline-md text-headline-md font-bold text-on-surface cursor-pointer" onclick="window.location.href='{{DATA:SCREEN:SCREEN_10}}'">ApplyWise</div>
+<div class="h-6 w-px bg-outline-variant mx-sm"></div>
+<!-- Document Info -->
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">description</span>
+<input aria-label="Resume Name" class="bg-transparent border-none text-on-surface font-body-md font-medium focus:ring-0 p-0 m-0 w-[250px] truncate hover:bg-surface-container-high rounded px-xs transition-colors" type="text" value="Master Software Engineer Resume">
+<span class="text-on-surface-variant text-label-sm font-label-sm flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">cloud_done</span>
+                    Saved just now
+                </span>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<!-- Toolbar Actions -->
+<div class="flex items-center bg-surface-container-low rounded-lg p-unit border border-outline-variant mr-sm">
+<button aria-label="Undo" class="p-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high rounded transition-colors" title="Undo">
+<span class="material-symbols-outlined text-[20px]">undo</span>
+</button>
+<button aria-label="Redo" class="p-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high rounded transition-colors" title="Redo">
+<span class="material-symbols-outlined text-[20px]">redo</span>
+</button>
+<div class="w-px h-4 bg-outline-variant mx-xs"></div>
+<button class="px-sm py-sm text-on-surface font-label-md flex items-center gap-xs hover:bg-surface-container-high rounded transition-colors">
+<span class="material-symbols-outlined text-[20px]">palette</span>
+                    Template
+                </button>
+<button class="px-sm py-sm text-on-surface font-label-md flex items-center gap-xs hover:bg-surface-container-high rounded transition-colors">
+<span class="material-symbols-outlined text-[20px]">troubleshoot</span>
+                    ATS Check
+                </button>
+<button class="px-sm py-sm text-primary font-label-md flex items-center gap-xs hover:bg-primary-fixed rounded transition-colors group">
+<span class="material-symbols-outlined text-[20px] group-hover:animate-pulse">auto_awesome</span>
+                    AI Improve
+                </button>
+</div>
+<!-- Primary Actions -->
+<button class="text-on-surface-variant font-label-md hover:bg-surface-container-highest px-md py-sm rounded-lg transition-colors flex items-center gap-xs mr-sm" title="Return to Dashboard" onclick="window.location.href='{{DATA:SCREEN:SCREEN_10}}'">
+<span class="material-symbols-outlined text-[20px]">exit_to_app</span>
+Exit Studio
+</button><button class="text-on-surface font-label-md hover:bg-surface-container-highest px-md py-sm rounded-lg border border-outline-variant transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[20px]">preview</span>
+                Preview
+            </button>
+<button class="bg-primary text-on-primary font-label-md px-md py-sm rounded-lg hover:bg-primary-fixed-variant hover:text-on-primary-fixed-variant transition-colors shadow-sm flex items-center gap-xs">
+<span class="material-symbols-outlined text-[20px]">add_box</span>
+                Tailor for Job
+            </button>
+<button class="p-sm text-on-surface-variant hover:bg-surface-container-highest rounded-full transition-colors ml-sm">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</nav>
+<!-- Main Workspace -->
+<main class="pt-16 flex-1 flex w-full h-full overflow-hidden">
+<!-- LEFT PANE: Section Navigator -->
+<aside class="w-[280px] bg-surface flex-shrink-0 border-r border-outline-variant flex flex-col h-full">
+<div class="p-md border-b border-outline-variant">
+<h2 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Document Structure</h2>
+</div>
+<div class="flex-1 overflow-y-auto pane-scroll p-sm space-y-unit">
+<!-- Nav Items (Draggable) -->
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-high rounded-md group cursor-pointer transition-colors bg-surface-container-highest">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-[18px] cursor-grab active:cursor-grabbing opacity-0 group-hover:opacity-100 transition-opacity">drag_indicator</span>
+<span class="font-body-sm font-medium text-on-surface">Personal Info</span>
+</div>
+<button class="text-outline hover:text-on-surface transition-colors" title="Hide Section">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-high rounded-md group cursor-pointer transition-colors">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-[18px] cursor-grab opacity-0 group-hover:opacity-100 transition-opacity">drag_indicator</span>
+<span class="font-body-sm font-medium text-on-surface">Professional Summary</span>
+</div>
+<button class="text-outline hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-high rounded-md group cursor-pointer transition-colors">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-[18px] cursor-grab opacity-0 group-hover:opacity-100 transition-opacity">drag_indicator</span>
+<span class="font-body-sm font-medium text-on-surface">Skills</span>
+</div>
+<button class="text-outline hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-high rounded-md group cursor-pointer transition-colors border-l-2 border-primary bg-primary-fixed-dim/10">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-[18px] cursor-grab opacity-0 group-hover:opacity-100 transition-opacity">drag_indicator</span>
+<span class="font-body-sm font-medium text-primary">Experience</span>
+</div>
+<button class="text-outline hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-high rounded-md group cursor-pointer transition-colors">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-[18px] cursor-grab opacity-0 group-hover:opacity-100 transition-opacity">drag_indicator</span>
+<span class="font-body-sm font-medium text-on-surface">Projects</span>
+</div>
+<button class="text-outline hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[18px]">visibility_off</span>
+</button>
+</div>
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-high rounded-md group cursor-pointer transition-colors">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-[18px] cursor-grab opacity-0 group-hover:opacity-100 transition-opacity">drag_indicator</span>
+<span class="font-body-sm font-medium text-on-surface">Education</span>
+</div>
+<button class="text-outline hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<div class="p-md border-t border-outline-variant">
+<button class="w-full py-sm border border-dashed border-outline-variant rounded-lg text-on-surface-variant font-label-md hover:bg-surface-container-high hover:text-on-surface transition-colors flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                    Custom Section
+                </button>
+</div>
+</aside>
+<!-- CENTER PANE: Editor -->
+<section class="flex-1 bg-surface-container-low overflow-y-auto pane-scroll p-lg relative">
+<div class="max-w-3xl mx-auto space-y-xl pb-3xl">
+<!-- Section: Personal Info (Collapsed) -->
+<div class="bg-surface border border-outline-variant rounded-xl overflow-hidden">
+<div class="px-md py-sm flex justify-between items-center cursor-pointer hover:bg-surface-container-lowest transition-colors">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline">person</span>
+<h3 class="font-label-md text-on-surface text-[16px]">Personal Info</h3>
+</div>
+<span class="material-symbols-outlined text-outline">expand_more</span>
+</div>
+</div>
+<!-- Section: Professional Summary -->
+<div class="bg-surface border border-outline-variant rounded-xl overflow-hidden shadow-sm">
+<div class="px-md py-sm border-b border-outline-variant flex justify-between items-center bg-surface-container-lowest">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">summarize</span>
+<h3 class="font-label-md text-on-surface text-[16px]">Professional Summary</h3>
+</div>
+<span class="material-symbols-outlined text-outline cursor-pointer">expand_less</span>
+</div>
+<div class="p-md">
+<div class="relative">
+<textarea class="w-full h-32 p-sm border border-outline-variant rounded-lg bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 focus:border-primary font-body-sm resize-none text-on-surface" placeholder="Write a brief summary of your professional background..."></textarea>
+<div class="absolute bottom-sm right-sm text-label-sm text-on-surface-variant">420/600</div>
+</div>
+<div class="flex justify-end gap-sm mt-sm">
+<button class="px-sm py-xs text-on-surface-variant border border-outline-variant rounded hover:bg-surface-container-high font-label-sm transition-colors">Generate Alternative</button>
+<button class="px-sm py-xs bg-primary-fixed/20 text-primary border border-primary/30 rounded hover:bg-primary-fixed/40 font-label-sm transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+                                Improve with AI
+                            </button>
+</div>
+</div>
+</div>
+<!-- Section: Experience (Active) -->
+<div class="bg-surface border-2 border-primary/20 rounded-xl overflow-hidden shadow-sm ai-border">
+<div class="px-md py-sm border-b border-outline-variant flex justify-between items-center bg-surface-container-lowest">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">work</span>
+<h3 class="font-label-md text-on-surface text-[16px]">Experience</h3>
+</div>
+<span class="material-symbols-outlined text-outline cursor-pointer">expand_less</span>
+</div>
+<div class="p-md space-y-md">
+<!-- Job Card 1 -->
+<div class="border border-outline-variant rounded-lg p-md relative group">
+<div class="absolute top-md right-md opacity-0 group-hover:opacity-100 transition-opacity flex gap-xs">
+<button class="text-outline hover:text-on-surface"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+<button class="text-outline hover:text-error"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+</div>
+<div class="grid grid-cols-2 gap-md mb-md">
+<div>
+<label class="block font-label-sm text-on-surface-variant mb-xs">Job Title</label>
+<input class="w-full p-xs border border-outline-variant rounded bg-surface-container-lowest font-body-sm focus:ring-1 focus:ring-primary focus:border-primary" type="text" value="Senior Software Engineer">
+</div>
+<div>
+<label class="block font-label-sm text-on-surface-variant mb-xs">Company</label>
+<input class="w-full p-xs border border-outline-variant rounded bg-surface-container-lowest font-body-sm focus:ring-1 focus:ring-primary focus:border-primary" type="text" value="TechNova Solutions">
+</div>
+</div>
+<div class="mb-md">
+<label class="block font-label-sm text-on-surface-variant mb-xs">Description / Achievements</label>
+<div class="space-y-sm">
+<!-- Bullet 1 -->
+<div class="flex items-start gap-sm group/bullet">
+<span class="material-symbols-outlined text-outline text-[16px] mt-xs cursor-grab">drag_indicator</span>
+<div class="flex-1 relative">
+<textarea class="w-full p-xs border border-outline-variant rounded bg-surface-container-lowest font-body-sm min-h-[60px] resize-none pr-[100px]">Led the migration of legacy monolithic architecture to microservices using Node.js and Docker, improving system scalability by 40%.</textarea>
+<div class="absolute top-xs right-xs flex items-center gap-xs">
+<div class="bg-tertiary-container/10 text-tertiary-container px-xs py-[2px] rounded text-[10px] font-bold flex items-center gap-[2px]">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span> 85
+                                                </div>
+<button class="text-primary hover:bg-primary-fixed/20 p-[2px] rounded transition-colors" title="AI Improve">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+</button>
+</div>
+</div>
+<button class="text-outline hover:text-error mt-xs opacity-0 group-hover/bullet:opacity-100 transition-opacity"><span class="material-symbols-outlined text-[16px]">close</span></button>
+</div>
+<!-- Bullet 2 (Needs Improvement) -->
+<div class="flex items-start gap-sm group/bullet">
+<span class="material-symbols-outlined text-outline text-[16px] mt-xs cursor-grab">drag_indicator</span>
+<div class="flex-1 relative">
+<textarea class="w-full p-xs border border-outline-variant rounded bg-surface-container-lowest font-body-sm min-h-[60px] resize-none pr-[100px]">Worked on frontend bugs and added new features to the dashboard.</textarea>
+<div class="absolute top-xs right-xs flex items-center gap-xs">
+<div class="bg-error-container/30 text-on-error-container px-xs py-[2px] rounded text-[10px] font-bold flex items-center gap-[2px]">
+<span class="w-2 h-2 rounded-full bg-error"></span> 42
+                                                </div>
+<button class="text-primary hover:bg-primary-fixed/20 p-[2px] rounded transition-colors bg-primary-fixed/10" title="AI Improve Suggestion Available">
+<span class="material-symbols-outlined text-[14px] animate-pulse">auto_awesome</span>
+</button>
+</div>
+</div>
+<button class="text-outline hover:text-error mt-xs opacity-0 group-hover/bullet:opacity-100 transition-opacity"><span class="material-symbols-outlined text-[16px]">close</span></button>
+</div>
+</div>
+<button class="mt-sm text-on-surface-variant font-label-sm flex items-center gap-xs hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]">add</span> Add Bullet
+                                </button>
+</div>
+</div>
+<button class="w-full py-sm border border-dashed border-outline-variant rounded-lg text-on-surface-variant font-label-md hover:bg-surface-container-high hover:text-on-surface transition-colors flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[18px]">add</span> Add Position
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- RIGHT PANE: Live Preview & ATS Drawer -->
+<aside class="w-[450px] bg-surface-container-lowest border-l border-outline-variant flex flex-col h-full relative">
+<!-- Preview Controls -->
+<div class="h-12 border-b border-outline-variant flex items-center justify-between px-md bg-surface">
+<div class="flex items-center gap-xs text-on-surface-variant">
+<button class="p-xs hover:bg-surface-container-high rounded transition-colors" title="Zoom Out"><span class="material-symbols-outlined text-[18px]">remove</span></button>
+<span class="font-label-sm text-[12px] w-12 text-center">Fit</span>
+<button class="p-xs hover:bg-surface-container-high rounded transition-colors" title="Zoom In"><span class="material-symbols-outlined text-[18px]">add</span></button>
+</div>
+<div class="flex items-center gap-xs font-label-sm text-on-surface-variant text-[12px]">
+<span class="material-symbols-outlined text-[16px]">find_in_page</span> Page 1 of 2
+                </div>
+</div>
+<!-- Preview Canvas (Simulated A4) -->
+<div class="flex-1 bg-surface-container-low overflow-y-auto pane-scroll p-md flex flex-col items-center">
+<!-- Warning Toast -->
+<div class="mb-md w-full bg-error-container/20 border border-error/20 text-on-surface font-body-sm p-sm rounded flex items-start gap-sm">
+<span class="material-symbols-outlined text-error text-[18px]">warning</span>
+<div>
+<span class="font-medium block">Layout Warning</span>
+<span class="text-on-surface-variant text-[12px]">Experience section may overflow awkwardly onto Page 2. Consider shortening bullet points.</span>
+</div>
+</div>
+<!-- Page 1 -->
+<div class="w-[400px] h-[565px] bg-white shadow-sm border border-outline-variant mb-md relative">
+<!-- Dummy Content roughly approximating a resume -->
+<div class="p-xl pb-0">
+<div class="border-b-2 border-slate-800 pb-sm mb-md text-center">
+<h1 class="text-[20px] font-serif font-bold text-slate-900">JOHN DOE</h1>
+<p class="text-[10px] text-slate-600 mt-xs">Senior Software Engineer | San Francisco, CA | john@example.com</p>
+</div>
+<div class="mb-md">
+<h2 class="text-[12px] font-bold text-slate-800 uppercase tracking-wider mb-xs border-b border-slate-300">Professional Summary</h2>
+<p class="text-[9px] text-slate-700 leading-relaxed">Results-driven Software Engineer with 8+ years of experience in designing, developing, and deploying scalable web applications. Proven track record of leading migrations to microservices architecture.</p>
+</div>
+<div class="mb-md">
+<h2 class="text-[12px] font-bold text-slate-800 uppercase tracking-wider mb-xs border-b border-slate-300">Experience</h2>
+<div class="mb-sm">
+<div class="flex justify-between items-baseline mb-[2px]">
+<h3 class="text-[10px] font-bold text-slate-900">TechNova Solutions</h3>
+<span class="text-[9px] text-slate-600">2020 - Present</span>
+</div>
+<div class="text-[9px] italic text-slate-700 mb-[4px]">Senior Software Engineer</div>
+<ul class="list-disc pl-sm text-[9px] text-slate-700 space-y-[2px]">
+<li class="">Led the migration of legacy monolithic architecture to microservices using Node.js and Docker, improving system scalability by 40%.</li>
+<li class="bg-amber-50">Worked on frontend bugs and added new features to the dashboard.</li>
+<li class="">Mentored junior developers and established code review guidelines.</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Page Break Indicator overlay -->
+<div class="absolute bottom-0 left-0 right-0 border-t border-dashed border-error/50 bg-error-container/10 text-center py-xs opacity-70">
+<span class="text-[10px] font-bold text-error">Page Break</span>
+</div>
+</div>
+</div>
+<!-- ATS Health Drawer (Bottom Sheet style on desktop right pane) -->
+<div class="h-48 border-t border-outline-variant bg-surface flex flex-col">
+<div class="px-md py-sm border-b border-outline-variant flex justify-between items-center cursor-pointer hover:bg-surface-container-lowest">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-tertiary-container">health_and_safety</span>
+<span class="font-label-md font-semibold text-on-surface">ATS Health Score</span>
+<div class="bg-tertiary-container/20 text-tertiary-container px-xs py-[2px] rounded text-[12px] font-bold">88 / 100</div>
+</div>
+<span class="material-symbols-outlined text-outline">expand_more</span>
+</div>
+<div class="flex-1 p-md grid grid-cols-2 gap-x-md gap-y-sm overflow-y-auto pane-scroll content-start">
+<div class="flex justify-between items-center">
+<span class="text-[12px] text-on-surface-variant font-medium">Parsing</span>
+<div class="flex items-center gap-xs"><div class="w-16 h-1.5 bg-surface-variant rounded-full overflow-hidden"><div class="h-full bg-tertiary-container w-[96%]"></div></div><span class="text-[10px] font-bold">96</span></div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-[12px] text-on-surface-variant font-medium">Formatting</span>
+<div class="flex items-center gap-xs"><div class="w-16 h-1.5 bg-surface-variant rounded-full overflow-hidden"><div class="h-full bg-tertiary-container w-[94%]"></div></div><span class="text-[10px] font-bold">94</span></div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-[12px] text-on-surface-variant font-medium">Readability</span>
+<div class="flex items-center gap-xs"><div class="w-16 h-1.5 bg-surface-variant rounded-full overflow-hidden"><div class="h-full bg-tertiary-container w-[90%]"></div></div><span class="text-[10px] font-bold">90</span></div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-[12px] text-on-surface-variant font-medium">Impact</span>
+<div class="flex items-center gap-xs"><div class="w-16 h-1.5 bg-surface-variant rounded-full overflow-hidden"><div class="h-full bg-amber-500 w-[72%]"></div></div><span class="text-[10px] font-bold text-amber-600">72</span></div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-[12px] text-on-surface-variant font-medium">Skills</span>
+<div class="flex items-center gap-xs"><div class="w-16 h-1.5 bg-surface-variant rounded-full overflow-hidden"><div class="h-full bg-primary w-[81%]"></div></div><span class="text-[10px] font-bold">81</span></div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-[12px] text-on-surface-variant font-medium">Experience</span>
+<div class="flex items-center gap-xs"><div class="w-16 h-1.5 bg-surface-variant rounded-full overflow-hidden"><div class="h-full bg-primary w-[84%]"></div></div><span class="text-[10px] font-bold">84</span></div>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<!-- Overlay: AI Improve Modal (Hidden by default, shown for demo) -->
+<!-- Note: In a real app this would be toggled via JS. Showing inline for design review. -->
+<div class="absolute inset-0 bg-on-background/20 backdrop-blur-sm z-[100] flex items-center justify-center hidden" id="aiModal">
+<div class="bg-surface w-[600px] rounded-xl shadow-lg border border-outline-variant overflow-hidden flex flex-col">
+<div class="px-lg py-md border-b border-outline-variant flex justify-between items-center bg-primary-fixed/5">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+<h2 class="font-headline-sm font-semibold text-on-surface">Improve Bullet Point</h2>
+</div>
+<button class="text-outline hover:text-on-surface transition-colors" onclick="document.getElementById('aiModal').classList.add('hidden')">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-lg space-y-md">
+<div>
+<label class="block font-label-sm text-on-surface-variant mb-xs">Original <span class="text-error ml-xs font-normal">(Score: 42)</span></label>
+<div class="p-sm bg-error-container/10 border border-error/20 rounded font-body-sm text-on-surface line-through text-on-surface-variant">
+                        Worked on frontend bugs and added new features to the dashboard.
+                    </div>
+</div>
+<div class="flex justify-center">
+<span class="material-symbols-outlined text-outline-variant">arrow_downward</span>
+</div>
+<div>
+<label class="block font-label-sm text-primary mb-xs flex items-center justify-between">
+<span class="">AI Suggestion <span class="text-tertiary-container ml-xs font-normal">(Score: 88)</span></span>
+<button class="text-[10px] border border-outline-variant px-xs py-[2px] rounded hover:bg-surface-container-high text-on-surface-variant">Regenerate</button>
+</label>
+<div class="relative group">
+<textarea class="w-full p-sm border border-primary/50 rounded bg-primary-fixed/5 font-body-sm min-h-[80px] resize-none focus:ring-2 focus:ring-primary/20 text-on-surface">Resolved critical frontend anomalies and engineered new dashboard functionalities using React and Redux, improving user engagement metrics by 15%.</textarea>
+</div>
+</div>
+<div class="bg-surface-container-low p-sm rounded text-[12px] text-on-surface-variant flex gap-sm items-start">
+<span class="material-symbols-outlined text-[16px] text-secondary mt-[2px]">lightbulb</span>
+<p class=""><strong>Why:</strong> The original lacked specific technologies and measurable outcomes. The suggestion adds action verbs ("Resolved", "Engineered"), specifies tools ("React", "Redux"), and includes a hypothetical metric. Update the 15% with your actual result.</p>
+</div>
+</div>
+<div class="px-lg py-md border-t border-outline-variant bg-surface-container-lowest flex justify-end gap-sm">
+<button class="px-md py-sm text-on-surface font-label-md hover:bg-surface-container-high rounded transition-colors" onclick="document.getElementById('aiModal').classList.add('hidden')">Reject</button>
+<button class="px-md py-sm bg-primary text-on-primary font-label-md rounded hover:bg-primary-fixed-variant transition-colors" onclick="document.getElementById('aiModal').classList.add('hidden')">Accept &amp; Update</button>
+</div>
+</div>
+</div>
+
+
+
+
+</body></html>

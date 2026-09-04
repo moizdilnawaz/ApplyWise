@@ -1,0 +1,453 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Onboarding - ApplyWise AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#001e2f",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#dce2f7",
+                        "tertiary-fixed-dim": "#89ceff",
+                        "tertiary-fixed": "#c9e6ff",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#c7c4d8",
+                        "ai-glow": "rgba(79, 70, 229, 0.05)",
+                        "on-primary": "#ffffff",
+                        "error": "#ef4444",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "outline": "#777587",
+                        "primary-container": "#4f46e5",
+                        "secondary": "#575e70",
+                        "on-background": "#191c1d",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#b8e0ff",
+                        "tertiary": "#004d70",
+                        "tertiary-container": "#006693",
+                        "on-primary-container": "#dad7ff",
+                        "on-secondary-fixed-variant": "#404758",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary-fixed": "#0f0069",
+                        "inverse-on-surface": "#f0f1f2",
+                        "success": "#10b981",
+                        "surface-container-high": "#e7e8e9",
+                        "secondary-container": "#d9dff5",
+                        "on-secondary-container": "#5c6274",
+                        "surface-container": "#edeeef",
+                        "inverse-primary": "#c3c0ff",
+                        "on-surface-variant": "#464555",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#e2dfff",
+                        "primary": "#3525cd",
+                        "on-secondary-fixed": "#141b2b",
+                        "warning": "#f59e0b",
+                        "tier-pro": "#4f46e5",
+                        "surface-tint": "#4d44e3",
+                        "secondary-fixed-dim": "#c0c6db",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-surface": "#191c1d",
+                        "on-tertiary-fixed-variant": "#004c6e",
+                        "tier-pro-plus": "#8b5cf6",
+                        "inverse-surface": "#2e3132",
+                        "background": "#f8f9fa",
+                        "surface-variant": "#e1e3e4",
+                        "surface": "#f8f9fa"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "2xl": "48px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "sidebar-collapsed": "72px",
+                        "base": "4px",
+                        "xl": "32px",
+                        "sidebar-desktop": "260px",
+                        "max-content": "1280px",
+                        "lg": "24px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Geist"],
+                        "headline-lg-mobile": ["Geist"],
+                        "body-sm": ["Inter"],
+                        "display-lg": ["Geist"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Geist"],
+                        "label-md": ["Geist"],
+                        "headline-md": ["Geist"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "1", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .ai-pulse {
+            animation: aiPulse 2s infinite;
+        }
+        @keyframes aiPulse {
+            0% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.4); }
+            70% { box-shadow: 0 0 0 6px rgba(79, 70, 229, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0); }
+        }
+        
+        .step-transition-enter {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+        .step-transition-enter-active {
+            opacity: 1;
+            transform: translateY(0);
+            transition: opacity 300ms, transform 300ms;
+        }
+        
+        .radio-card-input:checked + .radio-card-content {
+            border-color: #4f46e5;
+            background-color: #f0f1f2;
+        }
+        .radio-card-input:checked + .radio-card-content .check-icon {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col font-body-md overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top App Bar (Simplified for Onboarding) -->
+<header class="flex justify-between items-center h-16 px-lg sticky top-0 z-40 bg-surface/80 backdrop-blur-md border-b border-outline-variant">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[28px]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">psychology</span>
+<span class="font-headline-md text-headline-md font-bold text-primary tracking-tight">ApplyWise AI</span>
+</div>
+<div>
+<button class="text-on-surface-variant hover:text-primary transition-colors text-body-sm">Skip &amp; Explore</button>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center p-md sm:p-lg relative">
+<!-- Background subtle decorative elements -->
+<div class="absolute inset-0 pointer-events-none overflow-hidden z-0">
+<div class="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] rounded-full bg-primary/5 blur-[120px]"></div>
+<div class="absolute top-[60%] -right-[10%] w-[40%] h-[40%] rounded-full bg-tier-pro-plus/5 blur-[100px]"></div>
+</div>
+<!-- Onboarding Container -->
+<div class="w-full max-w-[600px] z-10 relative">
+<!-- Progress Tracker -->
+<div class="mb-xl">
+<div class="flex justify-between items-end mb-sm px-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="step-indicator">Step 1 of 3</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Initialization</span>
+</div>
+<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden flex">
+<div class="h-full bg-gradient-to-r from-primary to-tier-pro-plus w-1/3 transition-all duration-500 ease-in-out" id="progress-bar"></div>
+</div>
+<div class="flex justify-between mt-sm px-xs relative">
+<div class="flex flex-col items-center absolute left-[16.6%] -translate-x-1/2">
+<div class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-[10px] mb-1" id="step-1-icon">1</div>
+<span class="text-[10px] text-on-surface-variant font-medium">Intent</span>
+</div>
+<div class="flex flex-col items-center absolute left-[50%] -translate-x-1/2">
+<div class="w-6 h-6 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-label-sm text-[10px] mb-1" id="step-2-icon">2</div>
+<span class="text-[10px] text-outline font-medium">Role</span>
+</div>
+<div class="flex flex-col items-center absolute left-[83.3%] -translate-x-1/2">
+<div class="w-6 h-6 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-label-sm text-[10px] mb-1" id="step-3-icon">3</div>
+<span class="text-[10px] text-outline font-medium">Profile</span>
+</div>
+</div>
+</div>
+<!-- Card Container -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-lg md:p-xl shadow-[0_20px_40px_rgba(0,0,0,0.04)] relative overflow-hidden">
+<!-- Inner Glow for AI feel -->
+<div class="absolute inset-0 border border-primary/5 rounded-xl pointer-events-none"></div>
+<!-- Step 1: Intent -->
+<div class="step-content" id="step-1">
+<div class="text-center mb-xl">
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-xs tracking-tight">What are you looking for?</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Help our AI calibrate your initial strategy.</p>
+</div>
+<div class="space-y-sm">
+<label class="cursor-pointer block relative group">
+<input checked="" class="peer sr-only radio-card-input" name="intent" type="radio" value="new_job">
+<div class="radio-card-content flex items-center p-md border border-surface-variant rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-all duration-200">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-md text-primary">
+<span class="material-symbols-outlined">work</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-label-md text-label-md text-on-surface mb-1">New Job in Same Field</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-xs">Leveling up or moving horizontally.</p>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 transition-opacity check-icon">check_circle</span>
+</div>
+</label>
+<label class="cursor-pointer block relative group">
+<input class="peer sr-only radio-card-input" name="intent" type="radio" value="career_change">
+<div class="radio-card-content flex items-center p-md border border-surface-variant rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-all duration-200">
+<div class="w-10 h-10 rounded-full bg-tier-pro-plus/10 flex items-center justify-center mr-md text-tier-pro-plus">
+<span class="material-symbols-outlined">alt_route</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-label-md text-label-md text-on-surface mb-1">Career Pivot</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-xs">Transitioning into a completely new role.</p>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 transition-opacity check-icon">check_circle</span>
+</div>
+</label>
+<label class="cursor-pointer block relative group">
+<input class="peer sr-only radio-card-input" name="intent" type="radio" value="promoted">
+<div class="radio-card-content flex items-center p-md border border-surface-variant rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-all duration-200">
+<div class="w-10 h-10 rounded-full bg-warning/10 flex items-center justify-center mr-md text-warning">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-label-md text-label-md text-on-surface mb-1">Seeking Promotion</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-xs">Building leverage for internal advancement.</p>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 transition-opacity check-icon">check_circle</span>
+</div>
+</label>
+</div>
+<div class="mt-xl flex justify-end">
+<button class="bg-primary text-on-primary font-label-md text-label-md px-lg py-[10px] rounded hover:bg-primary-fixed-variant transition-colors flex items-center gap-2 active:scale-95 transform duration-150 shadow-sm" onclick="nextStep(2)">
+                            Continue
+                            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Step 2: Role (Hidden initially) -->
+<div class="step-content hidden opacity-0" id="step-2">
+<div class="text-center mb-xl">
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-xs tracking-tight">Define Your Target Role</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">What title are you aiming for?</p>
+</div>
+<div class="space-y-md">
+<div class="relative">
+<label class="sr-only" for="role-search">Search Roles</label>
+<span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-lowest border-2 border-surface-variant rounded-lg py-sm pl-[44px] pr-md font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all placeholder:text-outline h-[48px]" id="role-search" placeholder="e.g. Senior Software Engineer" type="text">
+<!-- Mock AI suggestions dropdown -->
+<div class="absolute w-full mt-1 bg-surface-container-lowest border border-surface-variant rounded-lg shadow-[0_10px_25px_rgba(0,0,0,0.1)] z-20 hidden" id="role-suggestions">
+<ul class="py-1">
+<li class="px-md py-sm hover:bg-surface-container-low cursor-pointer flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-[18px]">history</span>
+<span class="font-body-sm text-body-sm">Software Engineer</span>
+</li>
+<li class="px-md py-sm hover:bg-surface-container-low cursor-pointer flex items-center gap-sm text-primary">
+<span class="material-symbols-outlined text-[18px] text-tier-pro-plus">auto_awesome</span>
+<span class="font-body-sm text-body-sm">Senior Full Stack Developer</span>
+<span class="ml-auto text-[10px] bg-primary/10 text-primary px-2 py-0.5 rounded font-medium">AI Match</span>
+</li>
+</ul>
+</div>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-sm block">Quick Select:</span>
+<div class="flex flex-wrap gap-2">
+<button class="px-3 py-1.5 rounded-full border border-surface-variant bg-surface-container-lowest text-on-surface-variant font-label-md text-xs hover:border-primary hover:text-primary transition-colors">Software Eng</button>
+<button class="px-3 py-1.5 rounded-full border border-surface-variant bg-surface-container-lowest text-on-surface-variant font-label-md text-xs hover:border-primary hover:text-primary transition-colors">Product Manager</button>
+<button class="px-3 py-1.5 rounded-full border border-surface-variant bg-surface-container-lowest text-on-surface-variant font-label-md text-xs hover:border-primary hover:text-primary transition-colors">Data Scientist</button>
+<button class="px-3 py-1.5 rounded-full border border-surface-variant bg-surface-container-lowest text-on-surface-variant font-label-md text-xs hover:border-primary hover:text-primary transition-colors">UX Designer</button>
+</div>
+</div>
+<div class="mt-md p-md rounded-lg bg-surface-container-low border border-surface-variant/50">
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">info</span>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-0.5">Why this matters</h4>
+<p class="font-body-sm text-[13px] text-on-surface-variant leading-relaxed">We use your target role to parse your resume against thousands of successful applications to identify skill gaps instantly.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-xl flex justify-between items-center">
+<button class="text-on-surface-variant font-label-md text-label-md hover:text-on-surface transition-colors" onclick="prevStep(1)">Back</button>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-lg py-[10px] rounded hover:bg-primary-fixed-variant transition-colors flex items-center gap-2 active:scale-95 transform duration-150 shadow-sm" onclick="nextStep(3)">
+                            Continue
+                            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Step 3: Profile (Hidden initially) -->
+<div class="step-content hidden opacity-0" id="step-3">
+<div class="text-center mb-xl">
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-xs tracking-tight">Build Your Career Profile</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Provide data to initialize your AI workspace.</p>
+</div>
+<div class="space-y-md">
+<!-- Primary Option: Resume Upload -->
+<div class="relative border-2 border-dashed border-primary/40 rounded-xl p-lg text-center hover:bg-primary/5 transition-colors cursor-pointer group bg-surface-container-lowest">
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-on-primary font-label-sm text-[10px] px-2 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[12px]">star</span> Recommended
+                            </div>
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-sm text-primary group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-[24px]">upload_file</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface mb-1">Upload Resume</h3>
+<p class="font-body-sm text-[13px] text-on-surface-variant max-w-[250px] mx-auto mb-md">PDF, DOCX up to 5MB. We'll automatically parse and structure your experience.</p>
+<button class="bg-surface-container text-on-surface font-label-md text-xs px-md py-2 rounded-lg border border-surface-variant group-hover:border-primary/50 transition-colors">
+                                Browse Files
+                            </button>
+</div>
+<div class="flex items-center gap-md py-xs">
+<div class="h-px bg-surface-variant flex-grow"></div>
+<span class="font-label-sm text-[10px] text-outline uppercase tracking-wider">or</span>
+<div class="h-px bg-surface-variant flex-grow"></div>
+</div>
+<!-- Secondary Options -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+<button class="flex items-center gap-3 p-sm border border-surface-variant rounded-lg hover:border-outline hover:bg-surface-container-low transition-all text-left bg-surface-container-lowest">
+<div class="w-8 h-8 rounded bg-[#0077b5]/10 flex items-center justify-center text-[#0077b5] flex-shrink-0">
+<!-- Simple LinkedIn icon approximation -->
+<span class="font-bold font-headline-md leading-none">in</span>
+</div>
+<div>
+<span class="font-label-md text-[13px] text-on-surface block">Import LinkedIn</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Sync profile data</span>
+</div>
+</button>
+<button class="flex items-center gap-3 p-sm border border-surface-variant rounded-lg hover:border-outline hover:bg-surface-container-low transition-all text-left bg-surface-container-lowest">
+<div class="w-8 h-8 rounded bg-surface-container-highest flex items-center justify-center text-on-surface-variant flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">edit_document</span>
+</div>
+<div>
+<span class="font-label-md text-[13px] text-on-surface block">Start Manually</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Fill form from scratch</span>
+</div>
+</button>
+</div>
+</div>
+<div class="mt-xl pt-md border-t border-surface-variant flex justify-between items-center">
+<button class="text-on-surface-variant font-label-md text-label-md hover:text-on-surface transition-colors" onclick="prevStep(2)">Back</button>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-lg py-[10px] rounded hover:bg-primary-fixed-variant transition-colors flex items-center gap-2 active:scale-95 transform duration-150 shadow-sm opacity-50 cursor-not-allowed" disabled="" id="finish-btn">
+                            Complete Setup
+                            <span class="material-symbols-outlined text-[18px]">check</span>
+</button>
+</div>
+</div>
+</div>
+<div class="text-center mt-md">
+<p class="font-body-sm text-[12px] text-outline">By continuing, you agree to ApplyWise's <a class="underline hover:text-on-surface-variant" href="#">Terms</a> and <a class="underline hover:text-on-surface-variant" href="#">Privacy Policy</a>.</p>
+</div>
+</div>
+</main>
+<script>
+        // Simple Input interaction for search
+        const searchInput = document.getElementById('role-search');
+        const suggestions = document.getElementById('role-suggestions');
+
+        if(searchInput && suggestions) {
+            searchInput.addEventListener('focus', () => {
+                suggestions.classList.remove('hidden');
+            });
+            
+            // Basic outside click logic
+            document.addEventListener('click', (e) => {
+                if (!searchInput.contains(e.target) && !suggestions.contains(e.target)) {
+                    suggestions.classList.add('hidden');
+                }
+            });
+            
+            // Select suggestion
+            suggestions.querySelectorAll('li').forEach(li => {
+                li.addEventListener('click', () => {
+                    searchInput.value = li.querySelector('span:nth-child(2)').innerText;
+                    suggestions.classList.add('hidden');
+                });
+            });
+        }
+
+        // Step Navigation Logic
+        function nextStep(stepNum) {
+            hideAllSteps();
+            const nextEl = document.getElementById(`step-${stepNum}`);
+            nextEl.classList.remove('hidden');
+            
+            // Trigger reflow for animation
+            void nextEl.offsetWidth; 
+            
+            nextEl.classList.remove('opacity-0');
+            nextEl.classList.add('step-transition-enter-active');
+
+            updateProgress(stepNum);
+        }
+
+        function prevStep(stepNum) {
+            hideAllSteps();
+            const prevEl = document.getElementById(`step-${stepNum}`);
+            prevEl.classList.remove('hidden');
+            
+            void prevEl.offsetWidth;
+            
+            prevEl.classList.remove('opacity-0');
+            prevEl.classList.add('step-transition-enter-active');
+            
+            updateProgress(stepNum);
+        }
+
+        function hideAllSteps() {
+            document.querySelectorAll('.step-content').forEach(el => {
+                el.classList.add('hidden', 'opacity-0');
+                el.classList.remove('step-transition-enter-active');
+            });
+        }
+
+        function updateProgress(stepNum) {
+            const bar = document.getElementById('progress-bar');
+            const indicator = document.getElementById('step-indicator');
+            
+            // Update Text
+            indicator.innerText = `Step ${stepNum} of 3`;
+            
+            // Update Bar width
+            if (stepNum === 1) bar.style.width = '16.6%'; // Halfway to 1
+            if (stepNum === 2) bar.style.width = '50%';
+            if (stepNum === 3) bar.style.width = '83.3%';
+
+            // Update Icons
+            for(let i=1; i<=3; i++) {
+                const icon = document.getElementById(`step-${i}-icon`);
+                if(i < stepNum) {
+                    // Completed
+                    icon.innerHTML = '<span class="material-symbols-outlined text-[14px]">check</span>';
+                    icon.className = 'w-6 h-6 rounded-full bg-success text-on-primary flex items-center justify-center font-label-sm text-[10px] mb-1';
+                } else if (i === stepNum) {
+                    // Active
+                    icon.innerHTML = i;
+                    icon.className = 'w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-[10px] mb-1 ai-pulse';
+                } else {
+                    // Future
+                    icon.innerHTML = i;
+                    icon.className = 'w-6 h-6 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-label-sm text-[10px] mb-1';
+                }
+            }
+        }
+        
+        // Initialize progress
+        updateProgress(1);
+    </script>
+</body></html>

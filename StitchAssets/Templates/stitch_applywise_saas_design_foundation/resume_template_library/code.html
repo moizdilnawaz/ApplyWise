@@ -1,0 +1,449 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ApplyWise Architect - Resume Templates</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#464555",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f5f2ff",
+                        "background": "#fcf8ff",
+                        "on-secondary-fixed-variant": "#404758",
+                        "on-primary-fixed": "#0f0069",
+                        "tertiary-fixed-dim": "#ffb5a0",
+                        "inverse-on-surface": "#f3effc",
+                        "canvas-bg": "#edeeef",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#777587",
+                        "primary-fixed": "#e2dfff",
+                        "page-white": "#ffffff",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#dbe2f8",
+                        "tertiary": "#621500",
+                        "surface-container-high": "#eae6f4",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#b1afff",
+                        "on-tertiary-container": "#ff9e82",
+                        "ats-safe": "#006e4b",
+                        "on-surface": "#1b1b24",
+                        "surface-dim": "#dcd8e5",
+                        "inverse-primary": "#c3c0ff",
+                        "secondary-fixed-dim": "#bfc6db",
+                        "tertiary-container": "#892200",
+                        "secondary-fixed": "#dbe2f8",
+                        "outline-variant": "#c7c4d8",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "on-tertiary-fixed": "#3b0900",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#1b1b24",
+                        "on-secondary-container": "#5d6476",
+                        "preview-border": "#c7c4d8",
+                        "primary": "#1e00a9",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#872100",
+                        "surface-container-highest": "#e4e1ee",
+                        "surface-variant": "#e4e1ee",
+                        "surface-container": "#f0ecf9",
+                        "on-secondary-fixed": "#141b2b",
+                        "ats-warning": "#ba1a1a",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "tertiary-fixed": "#ffdbd1",
+                        "indigo-accent": "#4f46e5",
+                        "inverse-surface": "#302f39",
+                        "secondary": "#575e70",
+                        "surface": "#fcf8ff",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#3525cd",
+                        "surface-tint": "#4d44e3",
+                        "surface-bright": "#fcf8ff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "workspace-padding": "48px",
+                        "page-margin-x": "1.25in",
+                        "resume-gap-entry": "12px",
+                        "page-margin-y": "1in",
+                        "toolbar-height": "64px",
+                        "resume-gap-section": "24px"
+                    },
+                    "fontFamily": {
+                        "resume-name": ["Geist"],
+                        "resume-section": ["Geist"],
+                        "resume-small": ["Inter"],
+                        "resume-title": ["Geist"],
+                        "resume-body": ["Inter"],
+                        "ui-workspace-header": ["Geist"]
+                    },
+                    "fontSize": {
+                        "resume-name": ["36px", { "lineHeight": "40px", "letterSpacing": "-0.04em", "fontWeight": "600" }],
+                        "resume-section": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "resume-small": ["9px", { "lineHeight": "12px", "fontWeight": "400" }],
+                        "resume-title": ["18px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "resume-body": ["11px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "ui-workspace-header": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .geist-font { font-family: 'Geist', sans-serif; }
+        .template-card { transition: all 0.2s ease-in-out; }
+        .template-card:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(0,0,0,0.05); border-color: #1e00a9; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 h-toolbar-height flex justify-between items-center px-workspace-padding bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline flat no shadows">
+<div class="flex items-center gap-8">
+<span class="text-ui-workspace-header font-ui-workspace-header font-black text-primary dark:text-inverse-primary">ApplyWise Architect</span>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors py-2 px-3 rounded-md" href="#">Dashboard</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors py-2 px-3 rounded-md" href="#">History</a>
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors py-2 px-3" href="#">Templates</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex items-center gap-2 text-primary font-medium hover:bg-surface-container-low px-4 py-2 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">fact_check</span>
+                ATS Check
+            </button>
+<button class="bg-primary text-on-primary font-medium px-5 py-2 rounded-lg hover:opacity-90 transition-opacity">
+                Download PDF
+            </button>
+<div class="flex items-center gap-2 ml-2">
+<button class="p-2 rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined">share</span>
+</button>
+<button class="p-2 rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<img alt="User profile" class="w-8 h-8 rounded-full border border-outline-variant object-cover ml-2" data-alt="Professional headshot of a user, clean lighting, light background, optimized for a high-end SaaS platform profile picture icon." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl_F--7dvdZz_3ZhG4HZDlHPMhfBdcS5uOBTISW8AHKahIzgP5LSb6OnFCuQAJB6Ke4JUZxlHvNps7hwe6d73w32D2REq0clNJ9XNH15SLDxqY0-H566WFKLHChLuHG4YaK7djDJbtSAgiRyvuoCQ8L67Pf85lipA95-VehtCr1XRMV8a0csa_IDFS7mz7hxmll8HGJ6A6DwuYcYpRw64bcrl-3BQbIEHmPj017rclgF-5zvX3Y7Ag">
+</div>
+</div>
+</header>
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-toolbar-height h-[calc(100vh-64px)] flex flex-col py-4 px-2 bg-surface-container-lowest dark:bg-inverse-surface border-r border-outline-variant dark:border-outline w-64 z-40">
+<div class="px-4 mb-6 mt-2">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined text-primary">description</span>
+</div>
+<div>
+<h2 class="font-resume-name text-resume-name text-primary text-[16px] leading-tight">Resume Editor</h2>
+<p class="text-[12px] text-on-surface-variant">V2.0 Professional</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 space-y-1 px-2">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant dark:text-on-secondary-fixed-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined">dashboard_customize</span>
+<span class="font-resume-section text-resume-section text-[13px]">Layout</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant dark:text-on-secondary-fixed-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined">palette</span>
+<span class="font-resume-section text-resume-section text-[13px]">Colors</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant dark:text-on-secondary-fixed-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined">text_fields_alt</span>
+<span class="font-resume-section text-resume-section text-[13px]">Typography</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant dark:text-on-secondary-fixed-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined">list_alt</span>
+<span class="font-resume-section text-resume-section text-[13px]">Sections</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-primary dark:text-inverse-primary font-bold bg-primary-fixed dark:bg-primary-container translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">style</span>
+<span class="font-resume-section text-resume-section text-[13px]">Templates</span>
+</a>
+</nav>
+<div class="mt-auto px-4 mb-4">
+<button class="w-full flex items-center justify-center gap-2 bg-secondary-container text-on-secondary-container py-2 rounded-lg font-medium text-[14px] hover:bg-surface-dim transition-colors mb-4 border border-outline-variant">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+                AI Assist
+            </button>
+<div class="space-y-1">
+<a class="flex items-center gap-3 px-2 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">help_outline</span>
+<span class="text-[12px] font-medium">Help</span>
+</a>
+<a class="flex items-center gap-3 px-2 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">chat_bubble_outline</span>
+<span class="text-[12px] font-medium">Feedback</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 mt-toolbar-height min-h-[calc(100vh-64px)] bg-canvas-bg p-8 md:p-12 lg:p-workspace-padding">
+<div class="max-w-7xl mx-auto space-y-12">
+<!-- Page Header & Controls -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="space-y-2">
+<h1 class="geist-font text-4xl font-bold text-on-background tracking-tight">Resume Templates</h1>
+<p class="text-on-surface-variant text-lg">Professional templates designed for readability and ATS compatibility.</p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-4 bg-surface-container-lowest p-2 rounded-xl shadow-sm border border-outline-variant/30">
+<div class="relative w-full sm:w-64">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary text-sm" placeholder="Search templates..." type="text">
+</div>
+<div class="h-8 w-px bg-outline-variant hidden sm:block"></div>
+<div class="flex items-center gap-2 px-2">
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider mr-2">Layout</span>
+<button class="p-1.5 rounded-md bg-surface-variant text-on-surface-variant hover:bg-primary-fixed hover:text-primary transition-colors" title="One Column">
+<span class="material-symbols-outlined text-[20px]">view_agenda</span>
+</button>
+<button class="p-1.5 rounded-md text-on-surface-variant hover:bg-surface-variant transition-colors" title="Two Column">
+<span class="material-symbols-outlined text-[20px]">view_column</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Filters & ATS Mode -->
+<div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4 border-b border-outline-variant/50 pb-6">
+<div class="flex flex-wrap items-center gap-2">
+<button class="px-4 py-1.5 rounded-full bg-primary text-on-primary text-sm font-medium shadow-sm">All</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary text-sm font-medium transition-colors">Modern</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary text-sm font-medium transition-colors">Classic</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary text-sm font-medium transition-colors">Technical</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary text-sm font-medium transition-colors">Executive</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary text-sm font-medium transition-colors">Consulting</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary text-sm font-medium transition-colors">Minimal</button>
+</div>
+<!-- ATS Toggle -->
+<div class="flex items-center gap-3 bg-green-50 px-4 py-2 rounded-lg border border-green-200">
+<div class="flex items-center justify-center w-6 h-6 rounded-full bg-ats-safe">
+<span class="material-symbols-outlined text-white text-[14px]">check</span>
+</div>
+<span class="font-semibold text-ats-safe text-sm geist-font">ATS Safe Mode</span>
+<label class="relative inline-flex items-center cursor-pointer ml-2">
+<input checked="" class="sr-only peer" type="checkbox">
+<div class="w-9 h-5 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-ats-safe"></div>
+</label>
+</div>
+</div>
+<!-- ATS Warnings (Conditional Display) -->
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/30 flex items-start gap-4">
+<span class="material-symbols-outlined text-ats-warning mt-0.5">warning</span>
+<div>
+<h4 class="font-semibold text-on-background text-sm">ATS Parsing Optimizations Active</h4>
+<p class="text-sm text-on-surface-variant mt-1">When ATS Safe Mode is enabled, certain complex layouts (like multiple columns) are restricted to ensure 100% compatibility with Applicant Tracking Systems.</p>
+</div>
+</div>
+<!-- Template Grid -->
+<div>
+<h3 class="geist-font text-2xl font-semibold mb-6">Popular Templates</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+<!-- Template Card 1 (Modern) -->
+<div class="group template-card bg-surface-container-lowest rounded-xl border border-outline-variant/50 overflow-hidden flex flex-col relative">
+<div class="absolute top-3 left-3 flex gap-1 z-10">
+<span class="bg-ats-safe/10 text-ats-safe text-[10px] font-bold px-2 py-0.5 rounded-full border border-ats-safe/20 flex items-center gap-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[12px]">check_circle</span> ATS Safe
+                            </span>
+</div>
+<div class="h-64 bg-surface-container-low p-4 flex justify-center items-center relative overflow-hidden">
+<!-- Miniature Preview Representation -->
+<div class="w-4/5 h-[110%] bg-white shadow-md rounded-sm border border-preview-border p-3 flex flex-col gap-2 transform origin-top group-hover:scale-105 transition-transform duration-300">
+<div class="w-1/2 h-2 bg-on-background/80 rounded"></div>
+<div class="w-1/3 h-1 bg-on-surface-variant/50 rounded mb-2"></div>
+<div class="w-full h-px bg-outline-variant/50"></div>
+<div class="w-1/4 h-1.5 bg-primary/80 rounded mt-1"></div>
+<div class="space-y-1 mt-1">
+<div class="w-full h-1 bg-on-surface-variant/20 rounded"></div>
+<div class="w-5/6 h-1 bg-on-surface-variant/20 rounded"></div>
+<div class="w-4/5 h-1 bg-on-surface-variant/20 rounded"></div>
+</div>
+<div class="w-1/4 h-1.5 bg-primary/80 rounded mt-2"></div>
+<div class="space-y-1 mt-1">
+<div class="w-full h-1 bg-on-surface-variant/20 rounded"></div>
+<div class="w-5/6 h-1 bg-on-surface-variant/20 rounded"></div>
+</div>
+</div>
+<!-- Hover Overlay -->
+<div class="absolute inset-0 bg-inverse-surface/80 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center gap-3 backdrop-blur-sm">
+<button class="bg-primary-fixed text-on-primary-fixed font-semibold px-6 py-2 rounded-lg w-3/4 hover:bg-white transition-colors text-sm">Use Template</button>
+<button class="bg-transparent border border-outline text-white font-medium px-6 py-2 rounded-lg w-3/4 hover:bg-white/10 transition-colors text-sm">Preview</button>
+</div>
+</div>
+<div class="p-4 border-t border-outline-variant/30 bg-surface-container-lowest">
+<div class="flex justify-between items-center mb-1">
+<h4 class="font-resume-title text-resume-title text-on-background">Modern Clean</h4>
+</div>
+<div class="flex gap-2 mt-2">
+<span class="text-[11px] text-on-surface-variant bg-surface-variant px-2 py-0.5 rounded">One Column</span>
+<span class="text-[11px] text-on-surface-variant bg-surface-variant px-2 py-0.5 rounded">Software</span>
+</div>
+</div>
+</div>
+<!-- Template Card 2 (Classic) -->
+<div class="group template-card bg-surface-container-lowest rounded-xl border border-outline-variant/50 overflow-hidden flex flex-col relative">
+<div class="absolute top-3 left-3 flex gap-1 z-10">
+<span class="bg-ats-safe/10 text-ats-safe text-[10px] font-bold px-2 py-0.5 rounded-full border border-ats-safe/20 flex items-center gap-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[12px]">check_circle</span> ATS Safe
+                            </span>
+</div>
+<div class="h-64 bg-surface-container-low p-4 flex justify-center items-center relative overflow-hidden">
+<div class="w-4/5 h-[110%] bg-white shadow-md rounded-sm border border-preview-border p-3 flex flex-col gap-2 transform origin-top group-hover:scale-105 transition-transform duration-300 items-center text-center">
+<div class="w-2/3 h-2.5 bg-on-background/80 rounded mb-1"></div>
+<div class="w-full h-0.5 bg-on-background/80"></div>
+<div class="w-full h-px bg-outline-variant/50 mb-2"></div>
+<div class="w-1/3 h-1.5 bg-on-background/70 rounded mt-1 self-start"></div>
+<div class="space-y-1 mt-1 w-full flex flex-col items-start">
+<div class="w-full h-1 bg-on-surface-variant/30 rounded"></div>
+<div class="w-5/6 h-1 bg-on-surface-variant/30 rounded"></div>
+<div class="w-4/5 h-1 bg-on-surface-variant/30 rounded"></div>
+</div>
+</div>
+<div class="absolute inset-0 bg-inverse-surface/80 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center gap-3 backdrop-blur-sm">
+<button class="bg-primary-fixed text-on-primary-fixed font-semibold px-6 py-2 rounded-lg w-3/4 hover:bg-white transition-colors text-sm">Use Template</button>
+<button class="bg-transparent border border-outline text-white font-medium px-6 py-2 rounded-lg w-3/4 hover:bg-white/10 transition-colors text-sm">Preview</button>
+</div>
+</div>
+<div class="p-4 border-t border-outline-variant/30 bg-surface-container-lowest">
+<h4 class="font-resume-title text-resume-title text-on-background">Harvard Classic</h4>
+<div class="flex gap-2 mt-2">
+<span class="text-[11px] text-on-surface-variant bg-surface-variant px-2 py-0.5 rounded">One Column</span>
+<span class="text-[11px] text-on-surface-variant bg-surface-variant px-2 py-0.5 rounded">Finance</span>
+</div>
+</div>
+</div>
+<!-- Template Card 3 (Technical - 2 Col Warning) -->
+<div class="group template-card bg-surface-container-lowest rounded-xl border border-outline-variant/50 overflow-hidden flex flex-col relative opacity-60 grayscale-[50%]">
+<div class="absolute top-3 left-3 flex gap-1 z-10">
+<span class="bg-error/10 text-error text-[10px] font-bold px-2 py-0.5 rounded-full border border-error/20 flex items-center gap-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[12px]">warning</span> Two-Column Layout
+                            </span>
+</div>
+<div class="h-64 bg-surface-container-low p-4 flex justify-center items-center relative overflow-hidden">
+<div class="w-4/5 h-[110%] bg-white shadow-md rounded-sm border border-preview-border p-3 flex gap-2 transform origin-top group-hover:scale-105 transition-transform duration-300">
+<div class="w-1/3 h-full border-r border-outline-variant/30 pr-2 flex flex-col gap-2">
+<div class="w-full h-8 bg-surface-variant rounded-sm mb-2"></div>
+<div class="w-full h-1 bg-on-surface-variant/30 rounded"></div>
+<div class="w-4/5 h-1 bg-on-surface-variant/30 rounded"></div>
+</div>
+<div class="w-2/3 h-full pl-1 flex flex-col gap-2">
+<div class="w-3/4 h-2 bg-on-background/80 rounded mb-2"></div>
+<div class="w-1/3 h-1.5 bg-primary/70 rounded mt-1"></div>
+<div class="space-y-1 mt-1">
+<div class="w-full h-1 bg-on-surface-variant/20 rounded"></div>
+<div class="w-full h-1 bg-on-surface-variant/20 rounded"></div>
+</div>
+</div>
+</div>
+<div class="absolute inset-0 bg-inverse-surface/90 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center gap-3 backdrop-blur-md p-4 text-center">
+<p class="text-white text-xs mb-2">Disable ATS Safe Mode to use two-column templates.</p>
+<button class="bg-transparent border border-outline text-white font-medium px-6 py-2 rounded-lg w-full hover:bg-white/10 transition-colors text-sm">Preview</button>
+</div>
+</div>
+<div class="p-4 border-t border-outline-variant/30 bg-surface-container-lowest flex justify-between items-center">
+<div>
+<h4 class="font-resume-title text-resume-title text-on-background">Developer Split</h4>
+<div class="flex gap-2 mt-2">
+<span class="text-[11px] text-on-surface-variant bg-surface-variant px-2 py-0.5 rounded">Two Column</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant">lock</span>
+</div>
+</div>
+<!-- Template Card 4 (Executive) -->
+<div class="group template-card bg-surface-container-lowest rounded-xl border border-primary overflow-hidden flex flex-col relative ring-1 ring-primary shadow-[0_0_15px_rgba(30,0,169,0.1)]">
+<div class="absolute top-3 left-3 flex gap-1 z-10">
+<span class="bg-ats-safe/10 text-ats-safe text-[10px] font-bold px-2 py-0.5 rounded-full border border-ats-safe/20 flex items-center gap-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[12px]">check_circle</span> ATS Safe
+                            </span>
+</div>
+<div class="absolute top-3 right-3 z-10 bg-primary text-white rounded-full p-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div class="h-64 bg-surface-container-low p-4 flex justify-center items-center relative overflow-hidden">
+<div class="w-4/5 h-[110%] bg-white shadow-lg rounded-sm border-2 border-primary/20 p-3 flex flex-col gap-2 transform origin-top group-hover:scale-105 transition-transform duration-300">
+<div class="w-1/2 h-2.5 bg-primary/90 rounded mx-auto mb-1"></div>
+<div class="w-1/3 h-1 bg-on-surface-variant/60 rounded mx-auto mb-2"></div>
+<div class="w-full h-0.5 bg-primary/30"></div>
+<div class="w-1/4 h-1.5 bg-on-background/80 rounded mt-2"></div>
+<div class="space-y-1.5 mt-2">
+<div class="w-full h-1 bg-on-surface-variant/30 rounded"></div>
+<div class="w-5/6 h-1 bg-on-surface-variant/30 rounded"></div>
+<div class="w-11/12 h-1 bg-on-surface-variant/30 rounded"></div>
+</div>
+</div>
+<div class="absolute inset-0 bg-inverse-surface/80 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center gap-3 backdrop-blur-sm">
+<button class="bg-primary-fixed text-on-primary-fixed font-semibold px-6 py-2 rounded-lg w-3/4 hover:bg-white transition-colors text-sm">Customize</button>
+<button class="bg-transparent border border-outline text-white font-medium px-6 py-2 rounded-lg w-3/4 hover:bg-white/10 transition-colors text-sm">Preview</button>
+</div>
+</div>
+<div class="p-4 border-t border-outline-variant/30 bg-primary/5">
+<h4 class="font-resume-title text-resume-title text-primary font-bold">Executive Suite <span class="text-xs font-normal text-on-surface-variant ml-2">(Active)</span></h4>
+<div class="flex gap-2 mt-2">
+<span class="text-[11px] text-primary bg-primary-fixed px-2 py-0.5 rounded font-medium">One Column</span>
+<span class="text-[11px] text-on-surface-variant bg-surface-variant px-2 py-0.5 rounded">Leadership</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- My Templates Section -->
+<div class="pt-8 border-t border-outline-variant/30">
+<div class="flex justify-between items-center mb-6">
+<h3 class="geist-font text-2xl font-semibold">My Saved Templates</h3>
+<button class="text-sm font-medium text-primary hover:underline">View All</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Saved Template 1 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/50 p-4 flex gap-4 hover:shadow-md transition-shadow">
+<div class="w-20 h-28 bg-surface-container-low rounded border border-preview-border p-2 flex flex-col gap-1 shrink-0">
+<div class="w-full h-1 bg-primary/50 rounded"></div>
+<div class="w-2/3 h-0.5 bg-on-surface-variant/30 rounded"></div>
+<div class="w-full h-px bg-outline-variant/50 mt-1"></div>
+<div class="w-full h-0.5 bg-on-surface-variant/20 rounded mt-1"></div>
+<div class="w-4/5 h-0.5 bg-on-surface-variant/20 rounded"></div>
+</div>
+<div class="flex flex-col justify-between py-1 w-full">
+<div>
+<h4 class="font-semibold text-sm text-on-background">Tech Resume V2</h4>
+<p class="text-xs text-on-surface-variant mt-1">Last edited 2 days ago</p>
+<span class="inline-block mt-2 text-[10px] text-ats-safe bg-ats-safe/10 px-1.5 py-0.5 rounded">ATS Safe</span>
+</div>
+<div class="flex justify-end gap-1">
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container-high rounded transition-colors" title="Edit">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container-high rounded transition-colors" title="Duplicate">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-error hover:bg-error-container rounded transition-colors" title="Archive">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Add New Placeholder -->
+<button class="bg-surface-container-lowest border-2 border-dashed border-outline-variant rounded-xl p-4 flex flex-col items-center justify-center gap-2 hover:border-primary hover:bg-primary-fixed/20 transition-colors h-[150px]">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">add</span>
+</div>
+<span class="font-medium text-sm text-on-background">Create Custom Template</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

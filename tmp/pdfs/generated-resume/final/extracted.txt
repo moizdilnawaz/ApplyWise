@@ -1,0 +1,29 @@
+MUHAMMAD MOIZ
+Software Engineer | Medical Imaging & Healthcare Systems
++92 311 8977331 | moiz.dilnawaz@gmail.com | linkedin.com/in/muhammad-moiz-b57a92110 | Karachi, Pakistan
+PROFESSIONAL SUMMARY
+Software Engineer with 4+ years of experience building healthcare, medical imaging, full-stack, and mobile systems with
+measurable production outcomes.
+TECHNICAL SKILLS
+Programming Languages: C#, Python, JavaScript, Java, C++, and Dart.
+Frameworks & Platforms: .NET Core, ASP.NET Core, React, Next.js, Flutter, REST APIs, and PostgreSQL.
+Healthcare Systems: DICOM, PACS, HL7, FHIR, Mirth Connect, Orthanc, and healthcare interoperability.
+PROFESSIONAL EXPERIENCE
+Medical Imaging Systems Engineer - Ax Logica
+- Designed healthcare software for radiology workflows, supported 500+ daily imaging studies, improved study
+retrieval speed by 30%, and reduced manual data-entry errors by 40%.
+Senior Game Developer - Ciphers Realm
+- Developed and optimized mobile game systems, achieved a stable 60 FPS on mid-tier devices, and shipped two
+production titles.
+Junior Game Developer - Salsoft Technologies
+- Built mobile, web, and VR game projects in an Agile team and contributed to production release workflows.
+PROJECTS
+DICOM Study Router
+- Built reliable routing automation for imaging studies across hospital systems with zero downtime.
+KEY ACHIEVEMENTS
+- Workflow automation: Eliminated more than 15 hours per week of manual radiology workflow tasks.
+- Programming competition: Won first place in a university ACM speed programming competition.
+EDUCATION
+Bachelor of Science in Computer Science
+- Muhammad Ali Jinnah University, Karachi - graduated May 2021.
+Page 1 of 1
